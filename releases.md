@@ -1,8 +1,10 @@
 # Released projects
 
-Listing <!-- releases_count starts -->2,359<!-- releases_count ends --> releases across <!-- project_count starts -->411<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
+Listing <!-- releases_count starts -->2,360<!-- releases_count ends --> releases across <!-- project_count starts -->411<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
+* **[sqlite-utils](https://github.com/simonw/sqlite-utils)**: [4.2.2](https://github.com/simonw/sqlite-utils/releases/tag/4.2.2) - ([130 releases total](https://github.com/simonw/sqlite-utils/releases)) - 2026-11-29
+<br />Python CLI utility and library for manipulating SQLite databases
 * **[datasette-charts-pie](https://github.com/datasette/datasette-charts-pie)**: [0.1a0](https://github.com/datasette/datasette-charts-pie/releases/tag/0.1a0) - 2026-11-28
 <br />Pie, Donut, Sunburst, and Rose charts for datasette-charts
 * **[datasette-charts](https://github.com/datasette/datasette-charts)**: [0.5a0](https://github.com/datasette/datasette-charts/releases/tag/0.5a0) - ([6 releases total](https://github.com/datasette/datasette-charts/releases)) - 2026-11-28
@@ -95,8 +97,6 @@ Listing <!-- releases_count starts -->2,359<!-- releases_count ends --> releases
 <br />Save data from GitHub to a SQLite database
 * **[llm-openrouter](https://github.com/simonw/llm-openrouter)**: [0.7.1](https://github.com/simonw/llm-openrouter/releases/tag/0.7.1) - ([9 releases total](https://github.com/simonw/llm-openrouter/releases)) - 2026-09-02
 <br />LLM plugin for models hosted by OpenRouter
-* **[sqlite-utils](https://github.com/simonw/sqlite-utils)**: [4.2.1](https://github.com/simonw/sqlite-utils/releases/tag/4.2.1) - ([129 releases total](https://github.com/simonw/sqlite-utils/releases)) - 2026-08-13
-<br />Python CLI utility and library for manipulating SQLite databases
 * **[alchemy-utils](https://github.com/simonw/alchemy-utils)**: [0.1a1](https://github.com/simonw/alchemy-utils/releases/tag/0.1a1) - ([2 releases total](https://github.com/simonw/alchemy-utils/releases)) - 2026-08-13
 <br />Cross-database sqlite-utils built on SQLAlchemy
 * **[datasette-upload-dbs](https://github.com/simonw/datasette-upload-dbs)**: [0.5a0](https://github.com/simonw/datasette-upload-dbs/releases/tag/0.5a0) - ([9 releases total](https://github.com/simonw/datasette-upload-dbs/releases)) - 2026-08-11
