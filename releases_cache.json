@@ -10305,6 +10305,12 @@
     "description": "Build a search index across content from multiple SQLite database tables and run faceted searches against it using Datasette",
     "releases": [
       {
+        "published_at": "2026-12-01T01:10:36Z",
+        "published_day": "2026-12-01",
+        "release": "0.11.1",
+        "url": "https://github.com/dogsheep/dogsheep-beta/releases/tag/0.11.1"
+      },
+      {
         "published_at": "2026-04-08T17:51:51Z",
         "published_day": "2026-04-08",
         "release": "0.11",
@@ -10433,7 +10439,7 @@
     ],
     "repo": "dogsheep-beta",
     "repo_url": "https://github.com/dogsheep/dogsheep-beta",
-    "total_releases": 21
+    "total_releases": 22
   },
   "dogsheep-photos": {
     "description": "Upload your photos to S3 and import metadata about them into a SQLite database",

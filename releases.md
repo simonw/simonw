@@ -1,8 +1,10 @@
 # Released projects
 
-Listing <!-- releases_count starts -->2,361<!-- releases_count ends --> releases across <!-- project_count starts -->411<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
+Listing <!-- releases_count starts -->2,362<!-- releases_count ends --> releases across <!-- project_count starts -->411<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
+* **[dogsheep-beta](https://github.com/dogsheep/dogsheep-beta)**: [0.11.1](https://github.com/dogsheep/dogsheep-beta/releases/tag/0.11.1) - ([22 releases total](https://github.com/dogsheep/dogsheep-beta/releases)) - 2026-12-01
+<br />Build a search index across content from multiple SQLite database tables and run faceted searches against it using Datasette
 * **[datasette](https://github.com/simonw/datasette)**: [1.0a45](https://github.com/simonw/datasette/releases/tag/1.0a45) - ([181 releases total](https://github.com/simonw/datasette/releases)) - 2026-12-01
 <br />An open source multi-tool for exploring and publishing data
 * **[sqlite-utils](https://github.com/simonw/sqlite-utils)**: [4.2.2](https://github.com/simonw/sqlite-utils/releases/tag/4.2.2) - ([130 releases total](https://github.com/simonw/sqlite-utils/releases)) - 2026-11-29
@@ -165,8 +167,6 @@ Listing <!-- releases_count starts -->2,361<!-- releases_count ends --> releases
 <br />Configurable CAPTCHAs for Datasette paths using Cloudflare Turnstile
 * **[datasette-graphql](https://github.com/simonw/datasette-graphql)**: [3.0a1](https://github.com/simonw/datasette-graphql/releases/tag/3.0a1) - ([40 releases total](https://github.com/simonw/datasette-graphql/releases)) - 2026-04-08
 <br />Datasette plugin providing an automatic GraphQL API for your SQLite databases
-* **[dogsheep-beta](https://github.com/dogsheep/dogsheep-beta)**: [0.11](https://github.com/dogsheep/dogsheep-beta/releases/tag/0.11) - ([21 releases total](https://github.com/dogsheep/dogsheep-beta/releases)) - 2026-04-08
-<br />Build a search index across content from multiple SQLite database tables and run faceted searches against it using Datasette
 * **[datasette-template-sql](https://github.com/simonw/datasette-template-sql)**: [1.0.3](https://github.com/simonw/datasette-template-sql/releases/tag/1.0.3) - ([5 releases total](https://github.com/simonw/datasette-template-sql/releases)) - 2026-04-08
 <br />Datasette plugin for executing SQL queries from templates
 * **[scan-for-secrets](https://github.com/simonw/scan-for-secrets)**: [0.3](https://github.com/simonw/scan-for-secrets/releases/tag/0.3) - ([4 releases total](https://github.com/simonw/scan-for-secrets/releases)) - 2026-04-06
