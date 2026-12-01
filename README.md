@@ -4,6 +4,8 @@ Currently working on [Datasette](https://datasette.io/), [LLM](https://llm.datas
 
 ### Recent releases
 <!-- recent_releases starts -->
+[datasette 1.0a45](https://github.com/simonw/datasette/releases/tag/1.0a45) - 2026-12-01
+
 [sqlite-utils 4.2.2](https://github.com/simonw/sqlite-utils/releases/tag/4.2.2) - 2026-11-29
 
 [datasette-charts-pie 0.1a0](https://github.com/datasette/datasette-charts-pie/releases/tag/0.1a0) - 2026-11-28
@@ -17,8 +19,6 @@ Currently working on [Datasette](https://datasette.io/), [LLM](https://llm.datas
 [llm-glm 0.1](https://github.com/simonw/llm-glm/releases/tag/0.1) - 2026-11-23
 
 [ready-for-datasette 0.2](https://github.com/datasette/ready-for-datasette/releases/tag/0.2) - 2026-11-23
-
-[datasette-remote-metadata 0.2](https://github.com/simonw/datasette-remote-metadata/releases/tag/0.2) - 2026-11-23
 <!-- recent_releases ends -->
 More [recent releases](https://github.com/simonw/simonw/blob/main/releases.md)
 </td><td valign="top" width="34%">

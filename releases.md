@@ -1,8 +1,10 @@
 # Released projects
 
-Listing <!-- releases_count starts -->2,360<!-- releases_count ends --> releases across <!-- project_count starts -->411<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
+Listing <!-- releases_count starts -->2,361<!-- releases_count ends --> releases across <!-- project_count starts -->411<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
+* **[datasette](https://github.com/simonw/datasette)**: [1.0a45](https://github.com/simonw/datasette/releases/tag/1.0a45) - ([181 releases total](https://github.com/simonw/datasette/releases)) - 2026-12-01
+<br />An open source multi-tool for exploring and publishing data
 * **[sqlite-utils](https://github.com/simonw/sqlite-utils)**: [4.2.2](https://github.com/simonw/sqlite-utils/releases/tag/4.2.2) - ([130 releases total](https://github.com/simonw/sqlite-utils/releases)) - 2026-11-29
 <br />Python CLI utility and library for manipulating SQLite databases
 * **[datasette-charts-pie](https://github.com/datasette/datasette-charts-pie)**: [0.1a0](https://github.com/datasette/datasette-charts-pie/releases/tag/0.1a0) - 2026-11-28
@@ -31,8 +33,6 @@ Listing <!-- releases_count starts -->2,360<!-- releases_count ends --> releases
 <br />Observable Plot charts for Datasette Agent
 * **[datasette-enrichments](https://github.com/datasette/datasette-enrichments)**: [0.6a1](https://github.com/datasette/datasette-enrichments/releases/tag/0.6a1) - ([22 releases total](https://github.com/datasette/datasette-enrichments/releases)) - 2026-11-23
 <br />Tools for running enrichments against data stored in Datasette
-* **[datasette](https://github.com/simonw/datasette)**: [1.0a44](https://github.com/simonw/datasette/releases/tag/1.0a44) - ([180 releases total](https://github.com/simonw/datasette/releases)) - 2026-11-23
-<br />An open source multi-tool for exploring and publishing data
 * **[llm-gemini](https://github.com/simonw/llm-gemini)**: [0.38.1](https://github.com/simonw/llm-gemini/releases/tag/0.38.1) - ([60 releases total](https://github.com/simonw/llm-gemini/releases)) - 2026-11-20
 <br />LLM plugin to access Google's Gemini family of models
 * **[datasette-arrows](https://github.com/datasette/datasette-arrows)**: [0.1a0](https://github.com/datasette/datasette-arrows/releases/tag/0.1a0) - 2026-11-18
