@@ -901,6 +901,12 @@
     "description": "An open source multi-tool for exploring and publishing data",
     "releases": [
       {
+        "published_at": "2026-12-01T23:08:10Z",
+        "published_day": "2026-12-01",
+        "release": "1.0a46",
+        "url": "https://github.com/simonw/datasette/releases/tag/1.0a46"
+      },
+      {
         "published_at": "2026-12-01T00:04:32Z",
         "published_day": "2026-12-01",
         "release": "1.0a45",
@@ -1989,7 +1995,7 @@
     ],
     "repo": "datasette",
     "repo_url": "https://github.com/simonw/datasette",
-    "total_releases": 181
+    "total_releases": 182
   },
   "datasette-acl": {
     "description": "Advanced permission management for Datasette",

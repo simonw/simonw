@@ -4,9 +4,9 @@ Currently working on [Datasette](https://datasette.io/), [LLM](https://llm.datas
 
 ### Recent releases
 <!-- recent_releases starts -->
-[dogsheep-beta 0.11.1](https://github.com/dogsheep/dogsheep-beta/releases/tag/0.11.1) - 2026-12-01
+[datasette 1.0a46](https://github.com/simonw/datasette/releases/tag/1.0a46) - 2026-12-01
 
-[datasette 1.0a45](https://github.com/simonw/datasette/releases/tag/1.0a45) - 2026-12-01
+[dogsheep-beta 0.11.1](https://github.com/dogsheep/dogsheep-beta/releases/tag/0.11.1) - 2026-12-01
 
 [sqlite-utils 4.2.2](https://github.com/simonw/sqlite-utils/releases/tag/4.2.2) - 2026-11-29
 

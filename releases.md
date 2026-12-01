@@ -1,12 +1,12 @@
 # Released projects
 
-Listing <!-- releases_count starts -->2,362<!-- releases_count ends --> releases across <!-- project_count starts -->411<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
+Listing <!-- releases_count starts -->2,363<!-- releases_count ends --> releases across <!-- project_count starts -->411<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
+* **[datasette](https://github.com/simonw/datasette)**: [1.0a46](https://github.com/simonw/datasette/releases/tag/1.0a46) - ([182 releases total](https://github.com/simonw/datasette/releases)) - 2026-12-01
+<br />An open source multi-tool for exploring and publishing data
 * **[dogsheep-beta](https://github.com/dogsheep/dogsheep-beta)**: [0.11.1](https://github.com/dogsheep/dogsheep-beta/releases/tag/0.11.1) - ([22 releases total](https://github.com/dogsheep/dogsheep-beta/releases)) - 2026-12-01
 <br />Build a search index across content from multiple SQLite database tables and run faceted searches against it using Datasette
-* **[datasette](https://github.com/simonw/datasette)**: [1.0a45](https://github.com/simonw/datasette/releases/tag/1.0a45) - ([181 releases total](https://github.com/simonw/datasette/releases)) - 2026-12-01
-<br />An open source multi-tool for exploring and publishing data
 * **[sqlite-utils](https://github.com/simonw/sqlite-utils)**: [4.2.2](https://github.com/simonw/sqlite-utils/releases/tag/4.2.2) - ([130 releases total](https://github.com/simonw/sqlite-utils/releases)) - 2026-11-29
 <br />Python CLI utility and library for manipulating SQLite databases
 * **[datasette-charts-pie](https://github.com/datasette/datasette-charts-pie)**: [0.1a0](https://github.com/datasette/datasette-charts-pie/releases/tag/0.1a0) - 2026-11-28
