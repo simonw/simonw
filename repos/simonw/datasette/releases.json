@@ -4,6 +4,13 @@
   "releases": [
     {
       "author": "simonw",
+      "published_at": "2026-12-02T20:09:05Z",
+      "published_day": "2026-12-02",
+      "release": "1.0a47",
+      "url": "https://github.com/simonw/datasette/releases/tag/1.0a47"
+    },
+    {
+      "author": "simonw",
       "published_at": "2026-12-01T23:08:10Z",
       "published_day": "2026-12-01",
       "release": "1.0a46",
@@ -1278,6 +1285,6 @@
     }
   ],
   "repo": "datasette",
-  "total_releases": 182,
+  "total_releases": 183,
   "url": "https://github.com/simonw/datasette"
 }

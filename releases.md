@@ -1,9 +1,9 @@
 # Released projects
 
-Listing <!-- releases_count starts -->2,363<!-- releases_count ends --> releases across <!-- project_count starts -->411<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
+Listing <!-- releases_count starts -->2,364<!-- releases_count ends --> releases across <!-- project_count starts -->411<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
-* **[datasette](https://github.com/simonw/datasette)**: [1.0a46](https://github.com/simonw/datasette/releases/tag/1.0a46) - ([182 releases total](https://github.com/simonw/datasette/releases)) - 2026-12-01
+* **[datasette](https://github.com/simonw/datasette)**: [1.0a47](https://github.com/simonw/datasette/releases/tag/1.0a47) - ([183 releases total](https://github.com/simonw/datasette/releases)) - 2026-12-02
 <br />An open source multi-tool for exploring and publishing data
 * **[dogsheep-beta](https://github.com/dogsheep/dogsheep-beta)**: [0.11.1](https://github.com/dogsheep/dogsheep-beta/releases/tag/0.11.1) - ([22 releases total](https://github.com/dogsheep/dogsheep-beta/releases)) - 2026-12-01
 <br />Build a search index across content from multiple SQLite database tables and run faceted searches against it using Datasette
