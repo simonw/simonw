@@ -6,7 +6,7 @@ Runs as a GitHub Actions workflow, see [.github/workflows/backup.yml](https://gi
 
 Deploys a Datasette instance to https://datasette.simonwillison.net/
 
-## Datasette 1.0a40
+## Datasette deployment
 
 The deployed runtime and plugin versions are specified in [requirements-datasette.txt](requirements-datasette.txt). GraphQL 3.0a1 and search-all 1.1.5a0 support Datasette's new permissions APIs. Datasette-explain 0.2.2 or newer supports stored-query pages without a local adapter. [metadata.yml](metadata.yml) contains descriptive metadata; [datasette.yml](datasette.yml) contains settings, plugin configuration, and stored queries.
 
