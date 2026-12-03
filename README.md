@@ -4,6 +4,8 @@ Currently working on [Datasette](https://datasette.io/), [LLM](https://llm.datas
 
 ### Recent releases
 <!-- recent_releases starts -->
+[datasette-graphql 3.1a0](https://github.com/simonw/datasette-graphql/releases/tag/3.1a0) - 2026-12-03
+
 [datasette 1.0a47](https://github.com/simonw/datasette/releases/tag/1.0a47) - 2026-12-02
 
 [dogsheep-beta 0.11.1](https://github.com/dogsheep/dogsheep-beta/releases/tag/0.11.1) - 2026-12-01
@@ -17,8 +19,6 @@ Currently working on [Datasette](https://datasette.io/), [LLM](https://llm.datas
 [datasette-mcp 0.4](https://github.com/datasette/datasette-mcp/releases/tag/0.4) - 2026-11-27
 
 [datasette-agent 0.7a1](https://github.com/datasette/datasette-agent/releases/tag/0.7a1) - 2026-11-24
-
-[llm-glm 0.1](https://github.com/simonw/llm-glm/releases/tag/0.1) - 2026-11-23
 <!-- recent_releases ends -->
 More [recent releases](https://github.com/simonw/simonw/blob/main/releases.md)
 </td><td valign="top" width="34%">

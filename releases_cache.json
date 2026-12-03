@@ -5321,6 +5321,12 @@
     "description": "Datasette plugin providing an automatic GraphQL API for your SQLite databases",
     "releases": [
       {
+        "published_at": "2026-12-03T19:04:57Z",
+        "published_day": "2026-12-03",
+        "release": "3.1a0",
+        "url": "https://github.com/simonw/datasette-graphql/releases/tag/3.1a0"
+      },
+      {
         "published_at": "2026-04-08T18:32:44Z",
         "published_day": "2026-04-08",
         "release": "3.0a1",
@@ -5563,7 +5569,7 @@
     ],
     "repo": "datasette-graphql",
     "repo_url": "https://github.com/simonw/datasette-graphql",
-    "total_releases": 40
+    "total_releases": 41
   },
   "datasette-gunicorn": {
     "description": "Plugin for running Datasette using Gunicorn",

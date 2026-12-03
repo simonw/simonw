@@ -1,8 +1,10 @@
 # Released projects
 
-Listing <!-- releases_count starts -->2,364<!-- releases_count ends --> releases across <!-- project_count starts -->411<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
+Listing <!-- releases_count starts -->2,365<!-- releases_count ends --> releases across <!-- project_count starts -->411<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
+* **[datasette-graphql](https://github.com/simonw/datasette-graphql)**: [3.1a0](https://github.com/simonw/datasette-graphql/releases/tag/3.1a0) - ([41 releases total](https://github.com/simonw/datasette-graphql/releases)) - 2026-12-03
+<br />Datasette plugin providing an automatic GraphQL API for your SQLite databases
 * **[datasette](https://github.com/simonw/datasette)**: [1.0a47](https://github.com/simonw/datasette/releases/tag/1.0a47) - ([183 releases total](https://github.com/simonw/datasette/releases)) - 2026-12-02
 <br />An open source multi-tool for exploring and publishing data
 * **[dogsheep-beta](https://github.com/dogsheep/dogsheep-beta)**: [0.11.1](https://github.com/dogsheep/dogsheep-beta/releases/tag/0.11.1) - ([22 releases total](https://github.com/dogsheep/dogsheep-beta/releases)) - 2026-12-01
@@ -165,8 +167,6 @@ Listing <!-- releases_count starts -->2,364<!-- releases_count ends --> releases
 <br />gzip middleware for ASGI applications, extracted from Starlette
 * **[datasette-turnstile](https://github.com/simonw/datasette-turnstile)**: [0.1a3](https://github.com/simonw/datasette-turnstile/releases/tag/0.1a3) - ([4 releases total](https://github.com/simonw/datasette-turnstile/releases)) - 2026-04-08
 <br />Configurable CAPTCHAs for Datasette paths using Cloudflare Turnstile
-* **[datasette-graphql](https://github.com/simonw/datasette-graphql)**: [3.0a1](https://github.com/simonw/datasette-graphql/releases/tag/3.0a1) - ([40 releases total](https://github.com/simonw/datasette-graphql/releases)) - 2026-04-08
-<br />Datasette plugin providing an automatic GraphQL API for your SQLite databases
 * **[datasette-template-sql](https://github.com/simonw/datasette-template-sql)**: [1.0.3](https://github.com/simonw/datasette-template-sql/releases/tag/1.0.3) - ([5 releases total](https://github.com/simonw/datasette-template-sql/releases)) - 2026-04-08
 <br />Datasette plugin for executing SQL queries from templates
 * **[scan-for-secrets](https://github.com/simonw/scan-for-secrets)**: [0.3](https://github.com/simonw/scan-for-secrets/releases/tag/0.3) - ([4 releases total](https://github.com/simonw/scan-for-secrets/releases)) - 2026-04-06
