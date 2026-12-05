@@ -6343,6 +6343,12 @@
     "description": "LLM integration plugin for other plugins to depend on",
     "releases": [
       {
+        "published_at": "2026-12-05T23:12:52Z",
+        "published_day": "2026-12-05",
+        "release": "0.2a0",
+        "url": "https://github.com/datasette/datasette-llm/releases/tag/0.2a0"
+      },
+      {
         "published_at": "2026-11-14T23:59:28Z",
         "published_day": "2026-11-14",
         "release": "0.1a11",
@@ -6417,7 +6423,7 @@
     ],
     "repo": "datasette-llm",
     "repo_url": "https://github.com/datasette/datasette-llm",
-    "total_releases": 12
+    "total_releases": 13
   },
   "datasette-llm-accountant": {
     "description": "LLM accounting for Datasette",

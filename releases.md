@@ -1,8 +1,10 @@
 # Released projects
 
-Listing <!-- releases_count starts -->2,365<!-- releases_count ends --> releases across <!-- project_count starts -->411<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
+Listing <!-- releases_count starts -->2,366<!-- releases_count ends --> releases across <!-- project_count starts -->411<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
+* **[datasette-llm](https://github.com/datasette/datasette-llm)**: [0.2a0](https://github.com/datasette/datasette-llm/releases/tag/0.2a0) - ([13 releases total](https://github.com/datasette/datasette-llm/releases)) - 2026-12-05
+<br />LLM integration plugin for other plugins to depend on
 * **[datasette-graphql](https://github.com/simonw/datasette-graphql)**: [3.1a0](https://github.com/simonw/datasette-graphql/releases/tag/3.1a0) - ([41 releases total](https://github.com/simonw/datasette-graphql/releases)) - 2026-12-03
 <br />Datasette plugin providing an automatic GraphQL API for your SQLite databases
 * **[datasette](https://github.com/simonw/datasette)**: [1.0a47](https://github.com/simonw/datasette/releases/tag/1.0a47) - ([183 releases total](https://github.com/simonw/datasette/releases)) - 2026-12-02
@@ -49,8 +51,6 @@ Listing <!-- releases_count starts -->2,365<!-- releases_count ends --> releases
 <br />Datasette plugin for outputting tables in formats suitable for copy and paste
 * **[datasette-apps](https://github.com/datasette/datasette-apps)**: [0.4a0](https://github.com/datasette/datasette-apps/releases/tag/0.4a0) - ([8 releases total](https://github.com/datasette/datasette-apps/releases)) - 2026-11-15
 <br />Apps that live inside Datasette
-* **[datasette-llm](https://github.com/datasette/datasette-llm)**: [0.1a11](https://github.com/datasette/datasette-llm/releases/tag/0.1a11) - ([12 releases total](https://github.com/datasette/datasette-llm/releases)) - 2026-11-14
-<br />LLM integration plugin for other plugins to depend on
 * **[datasette-vega](https://github.com/simonw/datasette-vega)**: [0.7](https://github.com/simonw/datasette-vega/releases/tag/0.7) - ([4 releases total](https://github.com/simonw/datasette-vega/releases)) - 2026-11-14
 <br />Datasette plugin for visualizing data using Vega
 * **[datasette-leaflet](https://github.com/simonw/datasette-leaflet)**: [0.3](https://github.com/simonw/datasette-leaflet/releases/tag/0.3) - ([5 releases total](https://github.com/simonw/datasette-leaflet/releases)) - 2026-11-13

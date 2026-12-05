@@ -356,6 +356,13 @@ async def models(
 
 Get available models, filtered by configuration, API key availability, and hooks. Returns a list of model objects.
 
+The list is ordered for use in a model picker:
+
+1. The default model for the purpose (or the global default).
+2. Models from the purpose's `models` list, then the global `models` list, in configuration order.
+3. Any other configured endpoints, in configuration order.
+4. Every other installed LLM model, most recently registered first. LLM plugins usually register their newest models last, so this lists the newest OpenAI models ahead of older ones. Models added through LLM's `extra-openai-models.yaml` are registered after the built-in OpenAI models, so they come before them.
+
 Parameters:
 
 - **`actor`** (`Optional[dict]`): The Datasette actor dictionary. When provided, the `llm_filter_models` hook can use this to return only models the actor is allowed to use — for example, restricting anonymous users to cheaper models, or looking up per-user model allowlists in a database. Auditing plugins can also use this to log which actors are querying model availability.
@@ -570,7 +577,11 @@ Each `prompt()` and `chain()` call emits one `datasette_llm.prompt` span (scope 
 - `error.type`: the fully-qualified exception class name, such as `llm.errors.ModelError` (or just `ValueError` for built-in exceptions), if the call failed. `llm.PauseChain` is not an error
 - `datasette_llm.outcome`: `"abandoned"` or `"cancelled"` if the call did not finish, as described above; absent otherwise
 
-No prompt or response text, actor details or error messages are recorded. This plugin depends only on `opentelemetry-api`, so the span is a no-op until an OpenTelemetry SDK and tracer provider are configured. Spans that other code starts while it is current nest under it: for a chain that includes Datasette's own `db.query` spans for SQL run by tools during the chain.
+A `datasette_llm.token.usage` histogram (unit `{token}`) records each completed response's reported input and output tokens, with attributes `datasette_llm.purpose`, `gen_ai.request.model` and `gen_ai.token.type` (`input` or `output`). Because the purpose becomes a metric attribute, purposes should be fixed identifiers such as `"agent"`, never per-user or per-request values.
+
+The counts are the `input_tokens` and `output_tokens` that each model's LLM plugin reports, and providers count prompt caching differently. OpenAI and Gemini models include cached input tokens in the input count, while Claude models (via `llm-anthropic`) leave out cache reads and writes. Cached tokens are not recorded separately, so the input count is not a reliable measure of cost for workloads that hit the prompt cache, such as long tool-calling chains.
+
+No prompt or response text, actor details or error messages are recorded. This plugin depends only on `opentelemetry-api`, so the span and histogram are no-ops until an OpenTelemetry SDK and providers are configured. Spans that other code starts while the span is current nest under it: for a chain that includes Datasette's own `db.query` spans for SQL run by tools during the chain.
 
 ## Related Plugins
 

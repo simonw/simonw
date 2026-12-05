@@ -4,6 +4,8 @@ Currently working on [Datasette](https://datasette.io/), [LLM](https://llm.datas
 
 ### Recent releases
 <!-- recent_releases starts -->
+[datasette-llm 0.2a0](https://github.com/datasette/datasette-llm/releases/tag/0.2a0) - 2026-12-05
+
 [datasette-graphql 3.1a0](https://github.com/simonw/datasette-graphql/releases/tag/3.1a0) - 2026-12-03
 
 [datasette 1.0a47](https://github.com/simonw/datasette/releases/tag/1.0a47) - 2026-12-02
@@ -17,8 +19,6 @@ Currently working on [Datasette](https://datasette.io/), [LLM](https://llm.datas
 [datasette-charts 0.5a0](https://github.com/datasette/datasette-charts/releases/tag/0.5a0) - 2026-11-28
 
 [datasette-mcp 0.4](https://github.com/datasette/datasette-mcp/releases/tag/0.4) - 2026-11-27
-
-[datasette-agent 0.7a1](https://github.com/datasette/datasette-agent/releases/tag/0.7a1) - 2026-11-24
 <!-- recent_releases ends -->
 More [recent releases](https://github.com/simonw/simonw/blob/main/releases.md)
 </td><td valign="top" width="34%">
