@@ -23,18 +23,39 @@ Install this plugin in the same environment as Datasette:
 datasette install datasette-llm
 ```
 
-You'll also need at least one LLM model plugin installed:
+OpenAI models work out of the box. To get started, set an OpenAI API key:
 
 ```bash
-# For OpenAI models
-datasette install llm
+datasette llm keys set openai
+```
 
+Models from other providers need an [LLM plugin](https://llm.datasette.io/en/stable/plugins/directory.html) installed in the same environment:
+
+```bash
 # For Anthropic models
 datasette install llm-anthropic
+datasette llm keys set anthropic
 
 # For testing without API calls
 datasette install llm-echo
 ```
+
+### The `datasette llm` command
+
+This plugin adds a `datasette llm` command, which runs the [LLM command-line tool](https://llm.datasette.io/) inside the environment Datasette is installed in. Anything you can do with `llm` you can do with `datasette llm`. This is useful when Datasette was installed using a tool such as `uv tool install` or `pipx`, where the `llm` command is not on your path:
+
+```bash
+# See which models Datasette can use
+datasette llm models
+
+# Set the model to use if no default_model is configured
+datasette llm models default gpt-5.4-mini
+
+# Try a prompt
+datasette llm 'Five names for a pet pelican'
+```
+
+Keys and settings are stored in the same place as for the `llm` command, so keys you have already set with `llm keys set` will work too.
 
 ## Configuration
 
@@ -267,7 +288,7 @@ datasette-llm integrates with [datasette-secrets](https://github.com/datasette/d
 
 2. **Via the web interface**: Navigate to `/-/secrets` (requires `manage-secrets` permission)
 
-3. **Via llm CLI** (fallback): Keys set with `llm keys set openai` are also used
+3. **Via the `datasette llm` command** (fallback, good for local development): Keys set with `datasette llm keys set openai` or `llm keys set openai` are also used
 
 ### Key resolution order
 
