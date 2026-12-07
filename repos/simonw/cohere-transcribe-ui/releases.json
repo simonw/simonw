@@ -1,0 +1,8 @@
+{
+  "description": "A web UI for running the Cohere Transcribe 2 models on a Mac",
+  "owner": "simonw",
+  "releases": [],
+  "repo": "cohere-transcribe-ui",
+  "total_releases": 0,
+  "url": "https://github.com/simonw/cohere-transcribe-ui"
+}
