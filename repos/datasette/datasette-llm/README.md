@@ -13,8 +13,6 @@ This plugin provides a standard interface for Datasette plugins to use LLM model
 - **API key management**: Integration with [datasette-secrets](https://github.com/datasette/datasette-secrets) for secure key storage
 - **Hooks for extensibility**: Track usage, enforce policies, implement accounting
 
-See the [unreleased changes and compatibility notes](CHANGELOG.md#unreleased) before upgrading.
-
 ## Installation
 
 Install this plugin in the same environment as Datasette:
@@ -253,6 +251,31 @@ model = await llm.model({
 ```
 
 The same dictionary works with `llm.group()`. Direct definitions apply to that call and are not registered with LLM or added to later model listings. All model selection paths apply the configured allowlists, blocklists, key requirements and filter hooks.
+
+### Managing models in the browser
+
+Users with the `manage-llm-models` permission can choose models at `/-/llm`, linked from the Datasette menu as "LLM models". The page has two parts:
+
+- **Available models**: make every installed model available, optionally hiding some, or only the models you choose. Pick the default model, and whether models without an API key are hidden.
+- **Purposes**: one line for each registered purpose, showing its default model and how many models it can use. Open a purpose to give it its own default model and change its models. If you chose specific models above, the purpose starts with those: switch any of them off for this purpose, or offer it more. If every installed model is available, choose between every model for this purpose or only the models you pick, and hide any you don't want it to use.
+
+These map to the `default_model`, `models`, `blocked_models` and `require_keys` settings described above, with the same meaning. As you make changes the page shows which default model and which models each purpose would get, taking API keys and `llm_filter_models` hooks into account for a signed-out user. Nothing changes until you save.
+
+Only the root user has this permission by default. Grant it to other actors in `datasette.yaml`:
+
+```yaml
+permissions:
+  manage-llm-models:
+    id: alice
+```
+
+Settings in `datasette.yaml` win. Anything set there is shown on the page but can't be changed. For example, if `datasette.yaml` sets a purpose's `model`, that purpose's other settings can still be edited, but not its default. Hidden models are the exception: the page can hide more models than a `blocked_models` list in `datasette.yaml` does, but can't un-hide the ones it lists.
+
+API keys, `endpoints` and model `options` can only be set in `datasette.yaml`. Anyone who could add an endpoint and choose its key could send that API key to a server of their choosing.
+
+Changes are saved to Datasette's [internal database](https://docs.datasette.io/en/latest/internals.html#the-internal-database). By default that database is temporary and changes are lost when Datasette restarts, so start Datasette with `--internal internal.db` to keep them. Each save is kept as a row in the `datasette_llm_config` table, with who made it and when, and the page lists what each save changed, newest first. Several Datasette processes sharing one internal database pick up each other's changes the next time a plugin requests a model.
+
+Plugins that read `datasette.plugin_config("datasette-llm")` themselves will not see settings made in the browser. Use `llm.model()` and `llm.models()` instead.
 
 ### Falling back to LLM's default model
 

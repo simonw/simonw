@@ -4,7 +4,7 @@ Currently working on [Datasette](https://datasette.io/), [LLM](https://llm.datas
 
 ### Recent releases
 <!-- recent_releases starts -->
-[datasette-llm 0.2a0](https://github.com/datasette/datasette-llm/releases/tag/0.2a0) - 2026-12-05
+[datasette-llm 0.3a0](https://github.com/datasette/datasette-llm/releases/tag/0.3a0) - 2026-12-07
 
 [datasette-graphql 3.1a0](https://github.com/simonw/datasette-graphql/releases/tag/3.1a0) - 2026-12-03
 
