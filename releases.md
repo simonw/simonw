@@ -1,9 +1,9 @@
 # Released projects
 
-Listing <!-- releases_count starts -->2,367<!-- releases_count ends --> releases across <!-- project_count starts -->411<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
+Listing <!-- releases_count starts -->2,368<!-- releases_count ends --> releases across <!-- project_count starts -->411<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
-* **[datasette-llm](https://github.com/datasette/datasette-llm)**: [0.3a0](https://github.com/datasette/datasette-llm/releases/tag/0.3a0) - ([14 releases total](https://github.com/datasette/datasette-llm/releases)) - 2026-12-07
+* **[datasette-llm](https://github.com/datasette/datasette-llm)**: [0.3a1](https://github.com/datasette/datasette-llm/releases/tag/0.3a1) - ([15 releases total](https://github.com/datasette/datasette-llm/releases)) - 2026-12-07
 <br />LLM integration plugin for other plugins to depend on
 * **[datasette-graphql](https://github.com/simonw/datasette-graphql)**: [3.1a0](https://github.com/simonw/datasette-graphql/releases/tag/3.1a0) - ([41 releases total](https://github.com/simonw/datasette-graphql/releases)) - 2026-12-03
 <br />Datasette plugin providing an automatic GraphQL API for your SQLite databases

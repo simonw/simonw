@@ -4,6 +4,13 @@
   "releases": [
     {
       "author": "simonw",
+      "published_at": "2026-12-07T23:00:10Z",
+      "published_day": "2026-12-07",
+      "release": "0.3a1",
+      "url": "https://github.com/datasette/datasette-llm/releases/tag/0.3a1"
+    },
+    {
+      "author": "simonw",
       "published_at": "2026-12-07T07:03:41Z",
       "published_day": "2026-12-07",
       "release": "0.3a0",
@@ -102,6 +109,6 @@
     }
   ],
   "repo": "datasette-llm",
-  "total_releases": 14,
+  "total_releases": 15,
   "url": "https://github.com/datasette/datasette-llm"
 }

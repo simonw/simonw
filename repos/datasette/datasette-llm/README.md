@@ -254,7 +254,7 @@ The same dictionary works with `llm.group()`. Direct definitions apply to that c
 
 ### Managing models in the browser
 
-Users with the `manage-llm-models` permission can choose models at `/-/llm`, linked from the Datasette menu as "LLM models". The page has two parts:
+Users with the `manage-llm-models` permission can choose models at `/-/llm`, linked from the Datasette menu as "Manage LLMs". The page has two parts:
 
 - **Available models**: make every installed model available, optionally hiding some, or only the models you choose. Pick the default model, and whether models without an API key are hidden.
 - **Purposes**: one line for each registered purpose, showing its default model and how many models it can use. Open a purpose to give it its own default model and change its models. If you chose specific models above, the purpose starts with those: switch any of them off for this purpose, or offer it more. If every installed model is available, choose between every model for this purpose or only the models you pick, and hide any you don't want it to use.
