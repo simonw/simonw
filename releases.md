@@ -1,14 +1,14 @@
 # Released projects
 
-Listing <!-- releases_count starts -->2,368<!-- releases_count ends --> releases across <!-- project_count starts -->411<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
+Listing <!-- releases_count starts -->2,369<!-- releases_count ends --> releases across <!-- project_count starts -->411<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
+* **[datasette](https://github.com/simonw/datasette)**: [0.65.7](https://github.com/simonw/datasette/releases/tag/0.65.7) - ([184 releases total](https://github.com/simonw/datasette/releases)) - 2026-12-08
+<br />An open source multi-tool for exploring and publishing data
 * **[datasette-llm](https://github.com/datasette/datasette-llm)**: [0.3a1](https://github.com/datasette/datasette-llm/releases/tag/0.3a1) - ([15 releases total](https://github.com/datasette/datasette-llm/releases)) - 2026-12-07
 <br />LLM integration plugin for other plugins to depend on
 * **[datasette-graphql](https://github.com/simonw/datasette-graphql)**: [3.1a0](https://github.com/simonw/datasette-graphql/releases/tag/3.1a0) - ([41 releases total](https://github.com/simonw/datasette-graphql/releases)) - 2026-12-03
 <br />Datasette plugin providing an automatic GraphQL API for your SQLite databases
-* **[datasette](https://github.com/simonw/datasette)**: [1.0a47](https://github.com/simonw/datasette/releases/tag/1.0a47) - ([183 releases total](https://github.com/simonw/datasette/releases)) - 2026-12-02
-<br />An open source multi-tool for exploring and publishing data
 * **[dogsheep-beta](https://github.com/dogsheep/dogsheep-beta)**: [0.11.1](https://github.com/dogsheep/dogsheep-beta/releases/tag/0.11.1) - ([22 releases total](https://github.com/dogsheep/dogsheep-beta/releases)) - 2026-12-01
 <br />Build a search index across content from multiple SQLite database tables and run faceted searches against it using Datasette
 * **[sqlite-utils](https://github.com/simonw/sqlite-utils)**: [4.2.2](https://github.com/simonw/sqlite-utils/releases/tag/4.2.2) - ([130 releases total](https://github.com/simonw/sqlite-utils/releases)) - 2026-11-29
