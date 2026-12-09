@@ -6351,6 +6351,34 @@
     "repo_url": "https://github.com/simonw/datasette-leaflet-geojson",
     "total_releases": 8
   },
+  "datasette-llama-server": {
+    "description": "Run llama.cpp llama-server inside Datasette",
+    "releases": [
+      {
+        "published_at": "2026-12-09T22:49:53Z",
+        "published_day": "2026-12-09",
+        "release": "0.1a0",
+        "url": "https://github.com/datasette/datasette-llama-server/releases/tag/0.1a0"
+      }
+    ],
+    "repo": "datasette-llama-server",
+    "repo_url": "https://github.com/datasette/datasette-llama-server",
+    "total_releases": 1
+  },
+  "datasette-llama-server-mac": {
+    "description": "llama-server Apple Silicon packaged for Datasette Agent",
+    "releases": [
+      {
+        "published_at": "2026-12-09T22:58:54Z",
+        "published_day": "2026-12-09",
+        "release": "1.1.1a0",
+        "url": "https://github.com/datasette/datasette-llama-server-mac/releases/tag/1.1.1a0"
+      }
+    ],
+    "repo": "datasette-llama-server-mac",
+    "repo_url": "https://github.com/datasette/datasette-llama-server-mac",
+    "total_releases": 1
+  },
   "datasette-llm": {
     "description": "LLM integration plugin for other plugins to depend on",
     "releases": [

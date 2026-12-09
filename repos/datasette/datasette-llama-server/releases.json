@@ -1,0 +1,16 @@
+{
+  "description": "Run llama.cpp llama-server inside Datasette",
+  "owner": "datasette",
+  "releases": [
+    {
+      "author": "simonw",
+      "published_at": "2026-12-09T22:49:53Z",
+      "published_day": "2026-12-09",
+      "release": "0.1a0",
+      "url": "https://github.com/datasette/datasette-llama-server/releases/tag/0.1a0"
+    }
+  ],
+  "repo": "datasette-llama-server",
+  "total_releases": 1,
+  "url": "https://github.com/datasette/datasette-llama-server"
+}

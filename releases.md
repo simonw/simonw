@@ -1,8 +1,12 @@
 # Released projects
 
-Listing <!-- releases_count starts -->2,370<!-- releases_count ends --> releases across <!-- project_count starts -->411<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
+Listing <!-- releases_count starts -->2,372<!-- releases_count ends --> releases across <!-- project_count starts -->413<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
+* **[datasette-llama-server-mac](https://github.com/datasette/datasette-llama-server-mac)**: [1.1.1a0](https://github.com/datasette/datasette-llama-server-mac/releases/tag/1.1.1a0) - 2026-12-09
+<br />llama-server Apple Silicon packaged for Datasette Agent
+* **[datasette-llama-server](https://github.com/datasette/datasette-llama-server)**: [0.1a0](https://github.com/datasette/datasette-llama-server/releases/tag/0.1a0) - 2026-12-09
+<br />Run llama.cpp llama-server inside Datasette
 * **[datasette](https://github.com/simonw/datasette)**: [1.0a48](https://github.com/simonw/datasette/releases/tag/1.0a48) - ([185 releases total](https://github.com/simonw/datasette/releases)) - 2026-12-09
 <br />An open source multi-tool for exploring and publishing data
 * **[datasette-llm](https://github.com/datasette/datasette-llm)**: [0.3a1](https://github.com/datasette/datasette-llm/releases/tag/0.3a1) - ([15 releases total](https://github.com/datasette/datasette-llm/releases)) - 2026-12-07
