@@ -1,0 +1,8 @@
+{
+  "description": "Sign into Datasette with your Bluesky/AT Protocol DID",
+  "owner": "datasette",
+  "releases": [],
+  "repo": "datasette-auth-atproto",
+  "total_releases": 0,
+  "url": "https://github.com/datasette/datasette-auth-atproto"
+}
