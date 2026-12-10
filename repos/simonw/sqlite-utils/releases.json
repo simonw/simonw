@@ -4,6 +4,13 @@
   "releases": [
     {
       "author": "simonw",
+      "published_at": "2026-12-10T23:17:18Z",
+      "published_day": "2026-12-10",
+      "release": "4.3",
+      "url": "https://github.com/simonw/sqlite-utils/releases/tag/4.3"
+    },
+    {
+      "author": "simonw",
       "published_at": "2026-11-29T22:28:22Z",
       "published_day": "2026-11-29",
       "release": "4.2.2",
@@ -914,6 +921,6 @@
     }
   ],
   "repo": "sqlite-utils",
-  "total_releases": 130,
+  "total_releases": 131,
   "url": "https://github.com/simonw/sqlite-utils"
 }

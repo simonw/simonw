@@ -4,6 +4,8 @@ Currently working on [Datasette](https://datasette.io/), [LLM](https://llm.datas
 
 ### Recent releases
 <!-- recent_releases starts -->
+[sqlite-utils 4.3](https://github.com/simonw/sqlite-utils/releases/tag/4.3) - 2026-12-10
+
 [datasette-llama-server 0.1a1](https://github.com/datasette/datasette-llama-server/releases/tag/0.1a1) - 2026-12-10
 
 [datasette-llama-server-mac 1.1.1a0](https://github.com/datasette/datasette-llama-server-mac/releases/tag/1.1.1a0) - 2026-12-09
@@ -15,8 +17,6 @@ Currently working on [Datasette](https://datasette.io/), [LLM](https://llm.datas
 [datasette-graphql 3.1a0](https://github.com/simonw/datasette-graphql/releases/tag/3.1a0) - 2026-12-03
 
 [dogsheep-beta 0.11.1](https://github.com/dogsheep/dogsheep-beta/releases/tag/0.11.1) - 2026-12-01
-
-[sqlite-utils 4.2.2](https://github.com/simonw/sqlite-utils/releases/tag/4.2.2) - 2026-11-29
 
 [datasette-charts-pie 0.1a0](https://github.com/datasette/datasette-charts-pie/releases/tag/0.1a0) - 2026-11-28
 <!-- recent_releases ends -->

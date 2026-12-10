@@ -15733,6 +15733,12 @@
     "description": "Python CLI utility and library for manipulating SQLite databases",
     "releases": [
       {
+        "published_at": "2026-12-10T23:17:18Z",
+        "published_day": "2026-12-10",
+        "release": "4.3",
+        "url": "https://github.com/simonw/sqlite-utils/releases/tag/4.3"
+      },
+      {
         "published_at": "2026-11-29T22:28:22Z",
         "published_day": "2026-11-29",
         "release": "4.2.2",
@@ -16515,7 +16521,7 @@
     ],
     "repo": "sqlite-utils",
     "repo_url": "https://github.com/simonw/sqlite-utils",
-    "total_releases": 130
+    "total_releases": 131
   },
   "sqlite-utils-ask": {
     "description": "Ask questions of your data with LLM assistance",
