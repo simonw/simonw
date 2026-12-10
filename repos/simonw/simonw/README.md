@@ -4,9 +4,9 @@ Currently working on [Datasette](https://datasette.io/), [LLM](https://llm.datas
 
 ### Recent releases
 <!-- recent_releases starts -->
-[datasette-llama-server-mac 1.1.1a0](https://github.com/datasette/datasette-llama-server-mac/releases/tag/1.1.1a0) - 2026-12-09
+[datasette-llama-server 0.1a1](https://github.com/datasette/datasette-llama-server/releases/tag/0.1a1) - 2026-12-10
 
-[datasette-llama-server 0.1a0](https://github.com/datasette/datasette-llama-server/releases/tag/0.1a0) - 2026-12-09
+[datasette-llama-server-mac 1.1.1a0](https://github.com/datasette/datasette-llama-server-mac/releases/tag/1.1.1a0) - 2026-12-09
 
 [datasette 1.0a48](https://github.com/simonw/datasette/releases/tag/1.0a48) - 2026-12-09
 
