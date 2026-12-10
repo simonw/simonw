@@ -19,12 +19,9 @@ datasette install datasette-apps
 
 This plugin introduces a new interface at `/-/apps` for browsing and searching available apps.
 
-There are two types of app:
+Apps are HTML and JavaScript managed by this plugin. They run in a sandbox that limits them to approved Datasette data access and blocks communication with external sites unless those hosts have been explicitly allowed.
 
-- HTML and JavaScript apps managed by this plugin, which run in a sandbox that limits them to approved Datasette data access and blocks communication with external sites unless those hosts have been explicitly allowed.
-- Apps provided by other plugins that are written in Python and HTML/JavaScript which are unrestricted but can do more things
-
-This plugin allows you to create and modify HTML apps, and provides a plugin hook to enable other plugins to add their own Python apps to the system.
+This plugin allows you to create and modify these HTML apps.
 
 - `/-/apps` lets you browse available apps
 - `/-/apps/ULID` to interact with a full screen HTML app
@@ -90,8 +87,6 @@ An app declares the fragment URLs it supports with a JSON manifest in its HTML:
 
 Each `template` starts with `#` and can contain `{placeholder}` values. `params` optionally describes each placeholder: a `description`, and a `column` in `database/table/column` form naming where its values come from. The manifest is extracted into the `app_links` table every time the app's HTML is saved. Invalid entries are skipped.
 
-External apps advertise links by passing the same list as `metadata={"links": [...]}` to `Registry.add_app()`.
-
 [datasette-agent](https://github.com/datasette/datasette-agent) uses these manifests to connect apps together. The `app_links` tool lists the links advertised by every app the current user can view, optionally filtered to those that accept a value from a given database table, so that when the agent builds a new app it can link rows to views in existing apps. Tagging an app with `#` in a chat message also tells the agent which links that app advertises, and the `app_debug` tool accepts a `hash` to check that a link shows the right view.
 
 ### Data access
@@ -136,8 +131,6 @@ permissions:
     id: "*"
 ```
 
-External apps registered by plugins are not private by default, so they also require `view-app` permission unless the registering plugin supplies its own permission rules.
-
 Signed-in users can pin apps from the catalog and from individual stored app pages. Pinned apps appear first on `/-/apps`, and the three most recently used pinned apps are shown on the Datasette homepage using `top_homepage()`.
 
 The `/-/apps` catalog is searchable and paginated.
@@ -152,37 +145,7 @@ The edit page includes a private checkbox, SQL query database access, stored que
 
 ### Tagging apps in datasette-agent
 
-If [datasette-agent](https://github.com/datasette/datasette-agent) is installed, apps can be tagged with `#` in a chat message. The autocomplete lists the apps you have permission to view, including external apps. The agent is told the tagged app's ID and URL and whether you can edit it. Its HTML source is not attached: the agent reads that using the `app_view` tool, which requires `edit-app` permission.
-
-### External apps from plugins
-
-Datasette plugins can register their own apps that are independent of the HTML sandbox system. This allows apps with more complex requirements to still participate in other features built around the app registry.
-
-Apps that are not stored as HTML are called **external apps**. They can be added and removed using the `Registry` class.
-
-This example registers an additional app on startup:
-
-```python
-from datasette import hookimpl
-from datasette_apps import Registry
-
-
-@hookimpl
-async def startup(datasette):
-    await Registry(datasette).add_app(
-        id="myplugin:example",
-        name="Example plugin app",
-        description="A plugin-owned app that appears in /-/apps",
-        path="/-/myplugin-example",
-        source="myplugin",
-    )
-```
-
-Here's how to remove a single external app from the catalog by ID:
-
-```python
-await Registry(datasette).remove_app("myplugin:example")
-```
+If [datasette-agent](https://github.com/datasette/datasette-agent) is installed, apps can be tagged with `#` in a chat message. The autocomplete lists the apps you have permission to view. The agent is told the tagged app's ID and URL and whether you can edit it. Its HTML source is not attached: the agent reads that using the `app_view` tool, which requires `edit-app` permission.
 
 ## Development
 

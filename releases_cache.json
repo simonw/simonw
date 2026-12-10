@@ -6355,6 +6355,12 @@
     "description": "Run llama.cpp llama-server inside Datasette",
     "releases": [
       {
+        "published_at": "2026-12-10T06:39:03Z",
+        "published_day": "2026-12-10",
+        "release": "0.1a1",
+        "url": "https://github.com/datasette/datasette-llama-server/releases/tag/0.1a1"
+      },
+      {
         "published_at": "2026-12-09T22:49:53Z",
         "published_day": "2026-12-09",
         "release": "0.1a0",
@@ -6363,7 +6369,7 @@
     ],
     "repo": "datasette-llama-server",
     "repo_url": "https://github.com/datasette/datasette-llama-server",
-    "total_releases": 1
+    "total_releases": 2
   },
   "datasette-llama-server-mac": {
     "description": "llama-server Apple Silicon packaged for Datasette Agent",

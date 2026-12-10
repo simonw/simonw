@@ -7,7 +7,7 @@
 
 Run local models with llama.cpp's `llama-server` inside Datasette, so that [Datasette Agent](https://github.com/datasette/datasette-agent) can use them.
 
-The plugin runs `llama-server` as a subprocess in [router mode](https://github.com/ggml-org/llama.cpp/tree/master/tools/server#using-multiple-models), where one server can download, load and unload many models. It adds a page at `/-/llama-server` where an operator can install GGUF models from Hugging Face, see the models already downloaded, and choose which ones are available to Datasette Agent and anything else that uses [LLM](https://llm.datasette.io/).
+The plugin runs `llama-server` as a subprocess in [router mode](https://github.com/ggml-org/llama.cpp/tree/master/tools/server#using-multiple-models), where one server can download, load and unload many models. It adds a page at `/-/llama-server` where an operator can install GGUF models from Hugging Face, see the models already downloaded, and choose which ones are enabled: offered to Datasette Agent and anything else that uses [LLM](https://llm.datasette.io/).
 
 ## Installation
 
@@ -61,11 +61,11 @@ plugins:
 - `base_url`: use a llama-server that is already running somewhere else instead of launching one, for example `http://127.0.0.1:8080`. In this mode the plugin never starts or stops a process; it connects to that server. `path`, `port`, `args` and `autostart` are ignored.
 - `api_key`: the API key for the server at `base_url`, if it was started with `--api-key`. Use Datasette's secret handling (`api_key: {"$env": "LLAMA_API_KEY"}`) rather than putting the key in the file.
 
-If the server at `base_url` was started with a single model instead of in router mode, the page cannot install, load, unload or delete models. It still lists the model and lets you enable it for Datasette Agent.
+If the server at `base_url` was started with a single model instead of in router mode, the page cannot install, load, unload or delete models. It still lists the model and lets you enable it in Datasette.
 
 ### Keeping the enabled models across restarts
 
-The list of models enabled for Datasette Agent is stored in Datasette's [internal database](https://docs.datasette.io/en/latest/internals.html#the-internal-database). By default that database lives in memory, so the list is lost when Datasette restarts. Pass `--internal` to keep it on disk:
+The list of enabled models is stored in Datasette's [internal database](https://docs.datasette.io/en/latest/internals.html#the-internal-database). By default that database lives in memory, so the list is lost when Datasette restarts. Pass `--internal` to keep it on disk:
 ```bash
 datasette serve data.db --internal internal.db
 ```
@@ -87,7 +87,7 @@ permissions:
 
 Actors with the permission see a "Local model server" link in Datasette's menu. Everyone else gets a 403 from the page and from its JSON API.
 
-Using a model that has been enabled does not need this permission: that is controlled by Datasette Agent's own permissions.
+Using a model that has been enabled does not need this permission: that is controlled by datasette-llm's settings and by the permissions of the plugin using the model, such as Datasette Agent.
 
 ## Using the management page
 
@@ -97,7 +97,7 @@ The page shows:
 
 - **Server**: the state of llama-server, its build, where the binary was found, any error, and a collapsible log. A button restarts it.
 - **Free disk space** on the volume that holds the Hugging Face cache. llama-server stores models in the standard Hugging Face hub cache, the same place as other Hugging Face tools: `HF_HUB_CACHE` if set, otherwise `HF_HOME/hub`, otherwise `~/.cache/huggingface/hub`.
-- **Installed models**: every model llama-server can see in that cache, with its status, download progress, size on disk, context length and whether it accepts images. From here you can load and unload models, pause and resume downloads, delete models, and switch each one on or off for Datasette Agent. Deleting a model removes its files from the shared Hugging Face cache, so other tools using that cache lose it too.
+- **Installed models**: every model llama-server can see in that cache, with its status, download progress, size on disk, context length and whether it accepts images. From here you can load and unload models, pause and resume downloads, delete models, and enable or disable each one in Datasette with its "Enabled in Datasette" switch. Deleting a model removes its files from the shared Hugging Face cache, so other tools using that cache lose it too.
 - **Install from Hugging Face**: search Hugging Face for GGUF models, pick a quantization, and install it. Search runs in your browser against Hugging Face's public API. Results are limited to models whose chat template supports tool calls, because Datasette Agent needs tool calling. The page warns you before you start a download that is larger than the free disk space. Gated models need an `HF_TOKEN` environment variable set where Datasette runs. You can also type a model name directly as `user/repo` or `user/repo:QUANT`; without a quantization llama-server picks `Q4_K_M`, or the first file if there is no `Q4_K_M`.
 
 ## Monitoring
@@ -106,7 +106,7 @@ The management page has a live dashboard for a running server: generation speed 
 
 ## Using the models with Datasette Agent
 
-Enabled models are registered with [LLM](https://llm.datasette.io/) with ids starting `llama-server/`, for example `llama-server/unsloth/Qwen3.5-4B-GGUF:Q4_K_M`. They appear in Datasette Agent's model picker through [datasette-llm](https://github.com/datasette/datasette-llm), with no extra configuration.
+Enabled models are registered with [LLM](https://llm.datasette.io/) with ids starting `llama-server/`, for example `llama-server/unsloth/Qwen3.5-4B-GGUF:Q4_K_M`. [datasette-llm](https://github.com/datasette/datasette-llm) offers them to Datasette Agent and to every other plugin that uses it.
 
 The first prompt after Datasette starts takes longer, because llama-server and then the model have to load. A 4B model takes around half a minute the first time. With the default `--models-max 2`, two models can stay loaded; using a third unloads the least recently used one.
 
