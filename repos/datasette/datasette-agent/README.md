@@ -163,7 +163,7 @@ def register_agent_tools(datasette):
 
 ### Gating a tool with a permission
 
-`AgentTool` accepts an optional `required_permission: str | None` field. When set, the agent harness calls `datasette.allowed(action=required_permission, actor=actor)` for the current actor before sending the tool list to the LLM. If the actor lacks the permission, the tool is filtered out of the list — the model never sees it and cannot call it. There is no runtime "permission denied" branch your `fn` needs to handle.
+`AgentTool` accepts an optional `required_permission: str | None` field. When set, the agent harness calls `datasette.allowed(action=required_permission, actor=actor)` for the current actor before sending the tool list to the LLM. If the actor lacks the permission, the tool is filtered out of the list — the model never sees it and cannot call it. This applies to the chat assistant, to `datasette agent chat` and to background agents, which are checked against the actor they run as. There is no runtime "permission denied" branch your `fn` needs to handle.
 
 Your plugin is responsible for registering the action via Datasette's `register_actions` plugin hook:
 
