@@ -25,12 +25,14 @@ Each price object contains:
 - `input`: Price per million input tokens (in USD)
 - `output`: Price per million output tokens (in USD)
 - `input_cached`: Price per million cached input tokens (in USD), or `null` if the model does not offer cached token pricing
+- `cache_write` (optional) maps cache durations such as `5m`, `30m`, `1h` or `12h` to the total price in USD per million tokens written. Use this rate in place of the input rate for those tokens.
+- `cache_storage_per_hour` (optional) gives the price in USD per million tokens stored for one hour when the provider bills separately for storage.
 
 Example:
 
 ```json
 {
-  "updated_at": "2025-10-10",
+  "updated_at": "2026-12-11",
   "prices": [
     {
       "id": "amazon-nova-micro",
@@ -41,12 +43,16 @@ Example:
       "input_cached": null
     },
     {
-      "id": "amazon-nova-lite",
-      "vendor": "amazon",
-      "name": "Amazon Nova Lite",
-      "input": 0.06,
-      "output": 0.24,
-      "input_cached": null
+      "id": "gpt-6.3-astra",
+      "vendor": "openai",
+      "name": "GPT-6.3 Astra ≤272k",
+      "input": 8,
+      "output": 40,
+      "input_cached": 0.4,
+      "cache_write": {
+        "30m": 10,
+        "12h": 20
+      }
     }
   ]
 }
@@ -131,6 +137,8 @@ Each vendor file has the following structure:
     - `input`: Price per million input tokens (in USD)
     - `output`: Price per million output tokens (in USD)
     - `input_cached`: Price per million cached input tokens (in USD), or `null` if the model does not offer cached token pricing
+    - `cache_write` maps each duration to its write price per million tokens in USD. Include only durations with published prices and omit the field if none are available.
+    - `cache_storage_per_hour` gives the hourly storage price per million tokens in USD. Omit it if no separate storage price is published.
     - `from_date`: Start date for this pricing (ISO 8601 format, or `null` for current/initial prices)
     - `to_date`: End date for this pricing (ISO 8601 format, or `null` for an open-ended price)
 

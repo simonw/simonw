@@ -4,6 +4,13 @@
   "releases": [
     {
       "author": "simonw",
+      "published_at": "2026-12-11T21:16:05Z",
+      "published_day": "2026-12-11",
+      "release": "3.2a0",
+      "url": "https://github.com/simonw/datasette-graphql/releases/tag/3.2a0"
+    },
+    {
+      "author": "simonw",
       "published_at": "2026-12-03T19:04:57Z",
       "published_day": "2026-12-03",
       "release": "3.1a0",
@@ -291,6 +298,6 @@
     }
   ],
   "repo": "datasette-graphql",
-  "total_releases": 41,
+  "total_releases": 42,
   "url": "https://github.com/simonw/datasette-graphql"
 }
