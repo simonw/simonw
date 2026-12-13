@@ -4,6 +4,8 @@ Currently working on [Datasette](https://datasette.io/), [LLM](https://llm.datas
 
 ### Recent releases
 <!-- recent_releases starts -->
+[datasette-auth-atproto 0.1](https://github.com/datasette/datasette-auth-atproto/releases/tag/0.1) - 2026-12-12
+
 [datasette-graphql 3.2a0](https://github.com/simonw/datasette-graphql/releases/tag/3.2a0) - 2026-12-11
 
 [sqlite-utils 4.3](https://github.com/simonw/sqlite-utils/releases/tag/4.3) - 2026-12-10
@@ -17,8 +19,6 @@ Currently working on [Datasette](https://datasette.io/), [LLM](https://llm.datas
 [datasette-llm 0.3a1](https://github.com/datasette/datasette-llm/releases/tag/0.3a1) - 2026-12-07
 
 [dogsheep-beta 0.11.1](https://github.com/dogsheep/dogsheep-beta/releases/tag/0.11.1) - 2026-12-01
-
-[datasette-charts-pie 0.1a0](https://github.com/datasette/datasette-charts-pie/releases/tag/0.1a0) - 2026-11-28
 <!-- recent_releases ends -->
 More [recent releases](https://github.com/simonw/simonw/blob/main/releases.md)
 </td><td valign="top" width="34%">
