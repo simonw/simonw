@@ -1,8 +1,16 @@
 {
   "description": "Sign into Datasette with your Bluesky/AT Protocol DID",
   "owner": "datasette",
-  "releases": [],
+  "releases": [
+    {
+      "author": "simonw",
+      "published_at": "2026-12-12T23:35:39Z",
+      "published_day": "2026-12-12",
+      "release": "0.1",
+      "url": "https://github.com/datasette/datasette-auth-atproto/releases/tag/0.1"
+    }
+  ],
   "repo": "datasette-auth-atproto",
-  "total_releases": 0,
+  "total_releases": 1,
   "url": "https://github.com/datasette/datasette-auth-atproto"
 }

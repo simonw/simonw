@@ -1,8 +1,10 @@
 # Released projects
 
-Listing <!-- releases_count starts -->2,375<!-- releases_count ends --> releases across <!-- project_count starts -->413<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
+Listing <!-- releases_count starts -->2,376<!-- releases_count ends --> releases across <!-- project_count starts -->414<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
+* **[datasette-auth-atproto](https://github.com/datasette/datasette-auth-atproto)**: [0.1](https://github.com/datasette/datasette-auth-atproto/releases/tag/0.1) - 2026-12-12
+<br />Sign into Datasette with your Bluesky/AT Protocol DID
 * **[datasette-graphql](https://github.com/simonw/datasette-graphql)**: [3.2a0](https://github.com/simonw/datasette-graphql/releases/tag/3.2a0) - ([42 releases total](https://github.com/simonw/datasette-graphql/releases)) - 2026-12-11
 <br />Datasette plugin providing an automatic GraphQL API for your SQLite databases
 * **[sqlite-utils](https://github.com/simonw/sqlite-utils)**: [4.3](https://github.com/simonw/sqlite-utils/releases/tag/4.3) - ([131 releases total](https://github.com/simonw/sqlite-utils/releases)) - 2026-12-10

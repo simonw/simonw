@@ -19,6 +19,8 @@ Once installed, a **Sign in with Bluesky** option appears in the Datasette menu,
 
 Users enter their handle, such as `alice.bsky.social`, or a DID. They are then sent to their own account's authorization server to approve the sign in. This works with Bluesky and any other [AT Protocol](https://atproto.com/) PDS, including self-hosted ones.
 
+After signing in from the menu, users are returned to the page they were on. The menu link carries a signed `next` value for this, so a plain `?next=` added to a sign in URL is ignored and users go to the Datasette homepage instead.
+
 After signing in, the user gets a Datasette [actor](https://docs.datasette.io/en/stable/authentication.html#actors) like this:
 
 ```json
@@ -29,11 +31,13 @@ After signing in, the user gets a Datasette [actor](https://docs.datasette.io/en
   "display": "alice.bsky.social"
 }
 ```
-The `id` is the account's permanent DID. Handles can change, so use the DID when writing [permission rules](https://docs.datasette.io/en/stable/authentication.html#access-permissions-in-metadata). For example:
+The `id` is the account's permanent DID. Handles can change, so use the DID when writing [permission rules](https://docs.datasette.io/en/stable/authentication.html#access-permissions-in-metadata).
+
+To restrict access to your account, sign in to Datasette and open `/-/actor.json`. Copy the value of `actor.id` and replace `<your-account-DID>` below before enabling this rule.
 
 ```yaml
 allow:
-  id: did:plc:ewvi7nxzyoun6zhxrhs64oiz
+  id: "<your-account-DID>"
 ```
 `handle` is only set if the handle was verified bidirectionally at sign in. Otherwise it is `null` and `display` falls back to the DID.
 
@@ -41,17 +45,33 @@ The plugin only requests the `atproto` scope, so it is used purely for authentic
 
 ### Running in production
 
-The plugin acts as an [AT Protocol OAuth](https://atproto.com/specs/oauth) public client. Its client metadata document is served at:
+The plugin acts as an [AT Protocol OAuth](https://atproto.com/specs/oauth) public client. Its client metadata document, whose URL is also its `client_id`, is served at:
 
-    https://your-datasette.example.com/-/atproto/client-metadata.json
+    https://your-datasette.example.com/oauth-client-metadata.json
 
-Authorization servers fetch this URL, so Datasette must be reachable over **HTTPS** on the default port. If Datasette runs behind a proxy that terminates TLS, use the [force_https_urls](https://docs.datasette.io/en/stable/settings.html#force-https-urls) setting so the generated URLs start with `https://`:
+If Datasette uses a [base_url](https://docs.datasette.io/en/stable/settings.html#base-url) prefix the document is served at `/<base_url>/-/atproto/client-metadata.json` instead, and that URL is the `client_id`. `/-/atproto/client-metadata.json` also works at the domain root, returning the same document.
+
+Authorization servers fetch this URL, so Datasette must be reachable over **HTTPS** on the default port 443. AT Protocol authorization servers reject client URLs that include a port, so a site served at something like `https://example.com:8443/` cannot be used, and sign in shows an error explaining this. Sign in also shows an error if Datasette sees a plain `http://` URL for any host other than `localhost` or `127.0.0.1`. If Datasette runs behind a proxy that terminates TLS, use the [force_https_urls](https://docs.datasette.io/en/stable/settings.html#force-https-urls) setting so the generated URLs start with `https://`:
 
 ```bash
-datasette -s force_https_urls 1
+datasette --setting force_https_urls 1
 ```
 A reverse proxy must forward the public `Host` header (for nginx, `proxy_set_header Host $host;`). If Datasette sees requests for `127.0.0.1` or `localhost` that came through a proxy, or that use `force_https_urls`, sign in shows an error rather than falling back to local development mode.
-The `client_name` shown to users on the authorization screen comes from the instance `title` in metadata, falling back to "Datasette".
+
+### The authorization screen
+
+Bluesky's authorization server shows an untrusted client by its `client_id`. With the `/oauth-client-metadata.json` URL at the domain root it shows just the host name, such as `your-datasette.example.com`; with a `base_url` prefix it shows the full URL. The `client_name`, which comes from the instance `title` in metadata (falling back to "Datasette"), and the `logo_uri` are only shown by authorization servers that trust the client.
+
+You can link to your terms of service and privacy policy, and provide a logo, with these optional plugin settings:
+
+```yaml
+plugins:
+  datasette-auth-atproto:
+    tos_uri: https://your-datasette.example.com/terms
+    policy_uri: https://your-datasette.example.com/privacy
+    logo_uri: https://your-datasette.example.com/logo.png
+```
+These go in `datasette.yaml` on Datasette 1.0, or `metadata.yaml` on Datasette 0.65. When `tos_uri` and `policy_uri` are set, Bluesky turns the words "terms of service" and "privacy policy" on the authorization screen into links. Each value must be an `https://` URL; any other value is left out of the client metadata.
 
 ### Local development
 

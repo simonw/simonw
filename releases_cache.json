@@ -2669,6 +2669,20 @@
     "repo_url": "https://github.com/simonw/datasette-atom",
     "total_releases": 14
   },
+  "datasette-auth-atproto": {
+    "description": "Sign into Datasette with your Bluesky/AT Protocol DID",
+    "releases": [
+      {
+        "published_at": "2026-12-12T23:35:39Z",
+        "published_day": "2026-12-12",
+        "release": "0.1",
+        "url": "https://github.com/datasette/datasette-auth-atproto/releases/tag/0.1"
+      }
+    ],
+    "repo": "datasette-auth-atproto",
+    "repo_url": "https://github.com/datasette/datasette-auth-atproto",
+    "total_releases": 1
+  },
   "datasette-auth-existing-cookies": {
     "description": "Datasette plugin that authenticates users based on existing domain cookies",
     "releases": [
