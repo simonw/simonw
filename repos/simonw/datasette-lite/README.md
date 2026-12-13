@@ -163,6 +163,21 @@ Newline-delimited JSON works too - for example a file that looks like this:
 {"id": 2, "name": "Item 2"}
 ```
 
+## Loading data from a GitHub repository
+
+Use `?repo=` to load every CSV, TSV and JSON file in a public GitHub repository, including files in subdirectories. You can use either `owner/repo` or the full GitHub URL. These two links load the same data from [Inside Climate News](https://github.com/InsideClimateNews/2026-12-san-joaquin-cattle-air-pollution).
+
+- https://lite.datasette.io/?repo=InsideClimateNews/2026-12-san-joaquin-cattle-air-pollution
+- https://lite.datasette.io/?repo=https://github.com/InsideClimateNews/2026-12-san-joaquin-cattle-air-pollution
+
+Each file becomes a table in the `data` database. For example, `processed_data/by_county.csv` becomes [the `by_county` table](https://lite.datasette.io/?repo=InsideClimateNews/2026-12-san-joaquin-cattle-air-pollution#/data/by_county). Files with the same name get suffixes such as `_1` and `_2`.
+
+JSON files follow the [usual JSON import rules](#loading-json-data). A standalone object such as a `package.json` document can also become a single row, and a list of strings becomes a table with a `value` column.
+
+Datasette Lite lists directories on the default branch using the [GitHub Contents API](https://docs.github.com/en/rest/repos/contents#get-repository-content). If a directory reaches the 1,000-entry limit or listing the remaining directories could exhaust the API quota, it asks for the [recursive Git tree](https://docs.github.com/en/rest/git/trees#get-a-tree). It downloads the files in parallel from `raw.githubusercontent.com`.
+
+You can repeat `?repo=` or combine it with `?csv=` and `?json=` to load more files.
+
 ## Loading SQLite databases
 
 You can use this tool to open any SQLite database file that is hosted online and served with a `access-control-allow-origin: *` CORS header. Files served by GitHub Pages automatically include this header, as do database files that have been published online [using datasette publish](https://docs.datasette.io/en/stable/publish.html).
