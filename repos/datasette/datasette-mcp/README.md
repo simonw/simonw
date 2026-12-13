@@ -29,23 +29,32 @@ The endpoint uses MCP Streamable HTTP and exposes three read-only tools by defau
 
 Datasette database visibility and `execute-sql` permissions are enforced for every tool call. SQL uses the same `validate_sql_select()` and read-only `Database.execute()` path as Datasette's custom SQL interface.
 
-## Canned queries
+## Stored queries
 
-Datasette [canned queries](https://docs.datasette.io/en/stable/sql_queries.html#canned-queries) (called stored queries in Datasette 1.0), including writable canned queries, can be exposed as MCP tools by enabling this plugin setting:
+Datasette [stored queries](https://docs.datasette.io/en/latest/sql_queries.html), including writable stored queries, can be exposed as MCP tools by enabling this plugin setting:
 
 ```yaml
 plugins:
   datasette-mcp:
-    canned_queries: true
+    stored_queries: true
 ```
+
+The previous name for this setting, `canned_queries`, still works.
 
 This adds three more tools:
 
-- `list_canned_queries` lists the canned queries the current actor can view, optionally filtered to one database. Each entry includes the query's name, title, description, SQL (omitted if `hide_sql` is set), the parameters it accepts and whether it writes data.
-- `execute_canned_query` runs a read-only canned query with a dictionary of parameters and returns the same structured results as `execute_sql`.
-- `execute_writable_canned_query` runs a writable canned query and returns its success message and number of affected rows. This tool is annotated as destructive, so MCP clients can ask for confirmation before running it.
+- `list_stored_queries` lists the stored queries the current actor can view, one page at a time. Each entry includes the query's name, title, description, SQL (omitted if `hide_sql` is set), the parameters it accepts, whether it writes data and whether it is private to the current actor.
+- `execute_stored_query` runs a read-only stored query with a dictionary of parameters and returns the same structured results as `execute_sql`.
+- `execute_writable_stored_query` runs a writable stored query and returns its success message and number of affected rows. This tool is annotated as destructive, so MCP clients can ask for confirmation before running it.
 
-Canned queries follow the same permission checks as Datasette's own query pages for the actor making the MCP request: the actor needs `view-database` and `view-query` permission. On Datasette 1.0, untrusted stored queries also need `execute-sql`, or `execute-write-sql` plus the relevant table permissions for writes. Missing parameters default to empty strings, as they do in Datasette, and magic parameters such as `:_actor_id` are resolved from the MCP HTTP request.
+`list_stored_queries` accepts these optional arguments:
+
+- `database` lists only that database's queries.
+- `search` returns queries whose name, title, description or SQL contains that text.
+- `limit` sets the page size, from 1 to 1000. The default is 50.
+- `cursor` fetches the next page, using the `next_cursor` value from the previous page. `next_cursor` is `null` on the last page.
+
+Stored queries follow the same permission checks as Datasette's own query pages for the actor making the MCP request: the actor needs `view-database` and `view-query` permission, so private queries are only listed for and run by their owner. Untrusted stored queries also need `execute-sql`, or `execute-write-sql` plus the relevant table permissions for writes. Missing parameters default to empty strings, as they do in Datasette, and magic parameters such as `:_actor_id` are resolved from the MCP HTTP request.
 
 ## Registering additional MCP tools
 
