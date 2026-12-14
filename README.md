@@ -4,11 +4,11 @@ Currently working on [Datasette](https://datasette.io/), [LLM](https://llm.datas
 
 ### Recent releases
 <!-- recent_releases starts -->
+[sqlite-utils 4.4](https://github.com/simonw/sqlite-utils/releases/tag/4.4) - 2026-12-14
+
 [datasette-auth-atproto 0.1](https://github.com/datasette/datasette-auth-atproto/releases/tag/0.1) - 2026-12-12
 
 [datasette-graphql 3.2a0](https://github.com/simonw/datasette-graphql/releases/tag/3.2a0) - 2026-12-11
-
-[sqlite-utils 4.3](https://github.com/simonw/sqlite-utils/releases/tag/4.3) - 2026-12-10
 
 [datasette-llama-server 0.1a1](https://github.com/datasette/datasette-llama-server/releases/tag/0.1a1) - 2026-12-10
 
