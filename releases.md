@@ -1,8 +1,14 @@
 # Released projects
 
-Listing <!-- releases_count starts -->2,377<!-- releases_count ends --> releases across <!-- project_count starts -->414<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
+Listing <!-- releases_count starts -->2,380<!-- releases_count ends --> releases across <!-- project_count starts -->416<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
+* **[datasette-agent-sandbox-sprites](https://github.com/datasette/datasette-agent-sandbox-sprites)**: [0.1a0](https://github.com/datasette/datasette-agent-sandbox-sprites/releases/tag/0.1a0) - 2026-12-15
+<br />Fly Sprites 2 backend for Datasette Agent Sandbox
+* **[datasette-agent-sandbox](https://github.com/datasette/datasette-agent-sandbox)**: [0.1a0](https://github.com/datasette/datasette-agent-sandbox/releases/tag/0.1a0) - 2026-12-15
+<br />Sandbox tools and a provider interface for Datasette Agent
+* **[datasette-secrets](https://github.com/datasette/datasette-secrets)**: [0.3a1](https://github.com/datasette/datasette-secrets/releases/tag/0.3a1) - ([8 releases total](https://github.com/datasette/datasette-secrets/releases)) - 2026-12-15
+<br />Manage secrets such as API keys for use with other Datasette plugins
 * **[sqlite-utils](https://github.com/simonw/sqlite-utils)**: [4.4](https://github.com/simonw/sqlite-utils/releases/tag/4.4) - ([132 releases total](https://github.com/simonw/sqlite-utils/releases)) - 2026-12-14
 <br />Python CLI utility and library for manipulating SQLite databases
 * **[datasette-auth-atproto](https://github.com/datasette/datasette-auth-atproto)**: [0.1](https://github.com/datasette/datasette-auth-atproto/releases/tag/0.1) - 2026-12-12
@@ -271,8 +277,6 @@ Listing <!-- releases_count starts -->2,377<!-- releases_count ends --> releases
 <br />Web interface for searching your code using ripgrep, built as a Datasette plugin
 * **[datasette-queries](https://github.com/datasette/datasette-queries)**: [0.1.3a0](https://github.com/datasette/datasette-queries/releases/tag/0.1.3a0) - ([7 releases total](https://github.com/datasette/datasette-queries/releases)) - 2025-11-11
 <br />Save SQL queries in Datasette
-* **[datasette-secrets](https://github.com/datasette/datasette-secrets)**: [0.3a0](https://github.com/datasette/datasette-secrets/releases/tag/0.3a0) - ([7 releases total](https://github.com/datasette/datasette-secrets/releases)) - 2025-11-11
-<br />Manage secrets such as API keys for use with other Datasette plugins
 * **[datasette-create-view](https://github.com/datasette/datasette-create-view)**: [0.2a0](https://github.com/datasette/datasette-create-view/releases/tag/0.2a0) - ([3 releases total](https://github.com/datasette/datasette-create-view/releases)) - 2025-11-11
 <br />Create a SQL view from a query
 * **[datasette-write](https://github.com/simonw/datasette-write)**: [0.5a0](https://github.com/simonw/datasette-write/releases/tag/0.5a0) - ([8 releases total](https://github.com/simonw/datasette-write/releases)) - 2025-11-11

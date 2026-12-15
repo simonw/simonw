@@ -4,6 +4,13 @@
   "releases": [
     {
       "author": "simonw",
+      "published_at": "2026-12-15T22:27:05Z",
+      "published_day": "2026-12-15",
+      "release": "0.3a1",
+      "url": "https://github.com/datasette/datasette-secrets/releases/tag/0.3a1"
+    },
+    {
+      "author": "simonw",
       "published_at": "2025-11-11T01:56:21Z",
       "published_day": "2025-11-11",
       "release": "0.3a0",
@@ -53,6 +60,6 @@
     }
   ],
   "repo": "datasette-secrets",
-  "total_releases": 7,
+  "total_releases": 8,
   "url": "https://github.com/datasette/datasette-secrets"
 }

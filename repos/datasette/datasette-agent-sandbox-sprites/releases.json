@@ -1,0 +1,16 @@
+{
+  "description": "Fly Sprites 2 backend for Datasette Agent Sandbox",
+  "owner": "datasette",
+  "releases": [
+    {
+      "author": "simonw",
+      "published_at": "2026-12-15T22:58:14Z",
+      "published_day": "2026-12-15",
+      "release": "0.1a0",
+      "url": "https://github.com/datasette/datasette-agent-sandbox-sprites/releases/tag/0.1a0"
+    }
+  ],
+  "repo": "datasette-agent-sandbox-sprites",
+  "total_releases": 1,
+  "url": "https://github.com/datasette/datasette-agent-sandbox-sprites"
+}

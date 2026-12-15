@@ -2269,6 +2269,34 @@
     "repo_url": "https://github.com/datasette/datasette-agent-openai-imagegen",
     "total_releases": 1
   },
+  "datasette-agent-sandbox": {
+    "description": "Sandbox tools and a provider interface for Datasette Agent",
+    "releases": [
+      {
+        "published_at": "2026-12-15T22:50:58Z",
+        "published_day": "2026-12-15",
+        "release": "0.1a0",
+        "url": "https://github.com/datasette/datasette-agent-sandbox/releases/tag/0.1a0"
+      }
+    ],
+    "repo": "datasette-agent-sandbox",
+    "repo_url": "https://github.com/datasette/datasette-agent-sandbox",
+    "total_releases": 1
+  },
+  "datasette-agent-sandbox-sprites": {
+    "description": "Fly Sprites 2 backend for Datasette Agent Sandbox",
+    "releases": [
+      {
+        "published_at": "2026-12-15T22:58:14Z",
+        "published_day": "2026-12-15",
+        "release": "0.1a0",
+        "url": "https://github.com/datasette/datasette-agent-sandbox-sprites/releases/tag/0.1a0"
+      }
+    ],
+    "repo": "datasette-agent-sandbox-sprites",
+    "repo_url": "https://github.com/datasette/datasette-agent-sandbox-sprites",
+    "total_releases": 1
+  },
   "datasette-agent-sprites": {
     "description": "Datasette Agent tools for working with Fly Sprites",
     "releases": [
@@ -8665,6 +8693,12 @@
     "description": "Manage secrets such as API keys for use with other Datasette plugins",
     "releases": [
       {
+        "published_at": "2026-12-15T22:27:05Z",
+        "published_day": "2026-12-15",
+        "release": "0.3a1",
+        "url": "https://github.com/datasette/datasette-secrets/releases/tag/0.3a1"
+      },
+      {
         "published_at": "2025-11-11T01:56:21Z",
         "published_day": "2025-11-11",
         "release": "0.3a0",
@@ -8709,7 +8743,7 @@
     ],
     "repo": "datasette-secrets",
     "repo_url": "https://github.com/datasette/datasette-secrets",
-    "total_releases": 7
+    "total_releases": 8
   },
   "datasette-sentry": {
     "description": "Datasette plugin for configuring Sentry",

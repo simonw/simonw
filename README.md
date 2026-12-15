@@ -4,6 +4,12 @@ Currently working on [Datasette](https://datasette.io/), [LLM](https://llm.datas
 
 ### Recent releases
 <!-- recent_releases starts -->
+[datasette-agent-sandbox-sprites 0.1a0](https://github.com/datasette/datasette-agent-sandbox-sprites/releases/tag/0.1a0) - 2026-12-15
+
+[datasette-agent-sandbox 0.1a0](https://github.com/datasette/datasette-agent-sandbox/releases/tag/0.1a0) - 2026-12-15
+
+[datasette-secrets 0.3a1](https://github.com/datasette/datasette-secrets/releases/tag/0.3a1) - 2026-12-15
+
 [sqlite-utils 4.4](https://github.com/simonw/sqlite-utils/releases/tag/4.4) - 2026-12-14
 
 [datasette-auth-atproto 0.1](https://github.com/datasette/datasette-auth-atproto/releases/tag/0.1) - 2026-12-12
@@ -13,12 +19,6 @@ Currently working on [Datasette](https://datasette.io/), [LLM](https://llm.datas
 [datasette-llama-server 0.1a1](https://github.com/datasette/datasette-llama-server/releases/tag/0.1a1) - 2026-12-10
 
 [datasette-llama-server-mac 1.1.1a0](https://github.com/datasette/datasette-llama-server-mac/releases/tag/1.1.1a0) - 2026-12-09
-
-[datasette 1.0a48](https://github.com/simonw/datasette/releases/tag/1.0a48) - 2026-12-09
-
-[datasette-llm 0.3a1](https://github.com/datasette/datasette-llm/releases/tag/0.3a1) - 2026-12-07
-
-[dogsheep-beta 0.11.1](https://github.com/dogsheep/dogsheep-beta/releases/tag/0.11.1) - 2026-12-01
 <!-- recent_releases ends -->
 More [recent releases](https://github.com/simonw/simonw/blob/main/releases.md)
 </td><td valign="top" width="34%">
