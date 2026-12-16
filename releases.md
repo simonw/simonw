@@ -1,8 +1,10 @@
 # Released projects
 
-Listing <!-- releases_count starts -->2,381<!-- releases_count ends --> releases across <!-- project_count starts -->416<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
+Listing <!-- releases_count starts -->2,382<!-- releases_count ends --> releases across <!-- project_count starts -->416<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
+* **[datasette-enrichments](https://github.com/datasette/datasette-enrichments)**: [0.7a0](https://github.com/datasette/datasette-enrichments/releases/tag/0.7a0) - ([23 releases total](https://github.com/datasette/datasette-enrichments/releases)) - 2026-12-16
+<br />Tools for running enrichments against data stored in Datasette
 * **[datasette](https://github.com/simonw/datasette)**: [1.0a49](https://github.com/simonw/datasette/releases/tag/1.0a49) - ([186 releases total](https://github.com/simonw/datasette/releases)) - 2026-12-16
 <br />An open source multi-tool for exploring and publishing data
 * **[datasette-agent-sandbox-sprites](https://github.com/datasette/datasette-agent-sandbox-sprites)**: [0.1a0](https://github.com/datasette/datasette-agent-sandbox-sprites/releases/tag/0.1a0) - 2026-12-15
@@ -49,8 +51,6 @@ Listing <!-- releases_count starts -->2,381<!-- releases_count ends --> releases
 <br />MicroPython in a WASM sandbox as a tool for Datasette Agent
 * **[datasette-agent-charts](https://github.com/datasette/datasette-agent-charts)**: [0.1a3](https://github.com/datasette/datasette-agent-charts/releases/tag/0.1a3) - ([4 releases total](https://github.com/datasette/datasette-agent-charts/releases)) - 2026-11-23
 <br />Observable Plot charts for Datasette Agent
-* **[datasette-enrichments](https://github.com/datasette/datasette-enrichments)**: [0.6a1](https://github.com/datasette/datasette-enrichments/releases/tag/0.6a1) - ([22 releases total](https://github.com/datasette/datasette-enrichments/releases)) - 2026-11-23
-<br />Tools for running enrichments against data stored in Datasette
 * **[llm-gemini](https://github.com/simonw/llm-gemini)**: [0.38.1](https://github.com/simonw/llm-gemini/releases/tag/0.38.1) - ([60 releases total](https://github.com/simonw/llm-gemini/releases)) - 2026-11-20
 <br />LLM plugin to access Google's Gemini family of models
 * **[datasette-arrows](https://github.com/datasette/datasette-arrows)**: [0.1a0](https://github.com/datasette/datasette-arrows/releases/tag/0.1a0) - 2026-11-18
