@@ -1,8 +1,10 @@
 # Released projects
 
-Listing <!-- releases_count starts -->2,380<!-- releases_count ends --> releases across <!-- project_count starts -->416<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
+Listing <!-- releases_count starts -->2,381<!-- releases_count ends --> releases across <!-- project_count starts -->416<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
+* **[datasette](https://github.com/simonw/datasette)**: [1.0a49](https://github.com/simonw/datasette/releases/tag/1.0a49) - ([186 releases total](https://github.com/simonw/datasette/releases)) - 2026-12-16
+<br />An open source multi-tool for exploring and publishing data
 * **[datasette-agent-sandbox-sprites](https://github.com/datasette/datasette-agent-sandbox-sprites)**: [0.1a0](https://github.com/datasette/datasette-agent-sandbox-sprites/releases/tag/0.1a0) - 2026-12-15
 <br />Fly Sprites 2 backend for Datasette Agent Sandbox
 * **[datasette-agent-sandbox](https://github.com/datasette/datasette-agent-sandbox)**: [0.1a0](https://github.com/datasette/datasette-agent-sandbox/releases/tag/0.1a0) - 2026-12-15
@@ -19,8 +21,6 @@ Listing <!-- releases_count starts -->2,380<!-- releases_count ends --> releases
 <br />Run llama.cpp llama-server inside Datasette
 * **[datasette-llama-server-mac](https://github.com/datasette/datasette-llama-server-mac)**: [1.1.1a0](https://github.com/datasette/datasette-llama-server-mac/releases/tag/1.1.1a0) - 2026-12-09
 <br />llama-server Apple Silicon packaged for Datasette Agent
-* **[datasette](https://github.com/simonw/datasette)**: [1.0a48](https://github.com/simonw/datasette/releases/tag/1.0a48) - ([185 releases total](https://github.com/simonw/datasette/releases)) - 2026-12-09
-<br />An open source multi-tool for exploring and publishing data
 * **[datasette-llm](https://github.com/datasette/datasette-llm)**: [0.3a1](https://github.com/datasette/datasette-llm/releases/tag/0.3a1) - ([15 releases total](https://github.com/datasette/datasette-llm/releases)) - 2026-12-07
 <br />LLM integration plugin for other plugins to depend on
 * **[dogsheep-beta](https://github.com/dogsheep/dogsheep-beta)**: [0.11.1](https://github.com/dogsheep/dogsheep-beta/releases/tag/0.11.1) - ([22 releases total](https://github.com/dogsheep/dogsheep-beta/releases)) - 2026-12-01

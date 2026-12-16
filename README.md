@@ -4,6 +4,8 @@ Currently working on [Datasette](https://datasette.io/), [LLM](https://llm.datas
 
 ### Recent releases
 <!-- recent_releases starts -->
+[datasette 1.0a49](https://github.com/simonw/datasette/releases/tag/1.0a49) - 2026-12-16
+
 [datasette-agent-sandbox-sprites 0.1a0](https://github.com/datasette/datasette-agent-sandbox-sprites/releases/tag/0.1a0) - 2026-12-15
 
 [datasette-agent-sandbox 0.1a0](https://github.com/datasette/datasette-agent-sandbox/releases/tag/0.1a0) - 2026-12-15
@@ -17,8 +19,6 @@ Currently working on [Datasette](https://datasette.io/), [LLM](https://llm.datas
 [datasette-graphql 3.2a0](https://github.com/simonw/datasette-graphql/releases/tag/3.2a0) - 2026-12-11
 
 [datasette-llama-server 0.1a1](https://github.com/datasette/datasette-llama-server/releases/tag/0.1a1) - 2026-12-10
-
-[datasette-llama-server-mac 1.1.1a0](https://github.com/datasette/datasette-llama-server-mac/releases/tag/1.1.1a0) - 2026-12-09
 <!-- recent_releases ends -->
 More [recent releases](https://github.com/simonw/simonw/blob/main/releases.md)
 </td><td valign="top" width="34%">
