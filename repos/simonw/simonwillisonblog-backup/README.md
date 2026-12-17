@@ -12,6 +12,8 @@ The deployed runtime and plugin versions are specified in [requirements-datasett
 
 The OpenAI plugin and its embedding-search and question-answering queries have been removed. FAISS and the existing embedding data remain available for SQL queries.
 
+On Fly, [datasette-ip-rate-limit](https://github.com/datasette/datasette-ip-rate-limit) limits GET requests under `/simonwillisonblog/` by `Fly-Client-IP`. Each IP starts with 60 requests and regains one per second. Exceeding the limit triggers a 60-second block with HTTP 429 and a `Retry-After` header. The homepage, static assets and `/simonwillisonblog.db` download are outside this rule.
+
 ### Run locally and test
 
 ```sh
