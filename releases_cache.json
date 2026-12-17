@@ -4805,6 +4805,12 @@
     "description": "Enrich data using regular expressions powered by re2",
     "releases": [
       {
+        "published_at": "2026-12-17T01:02:01Z",
+        "published_day": "2026-12-17",
+        "release": "0.2a0",
+        "url": "https://github.com/datasette/datasette-enrichments-re2/releases/tag/0.2a0"
+      },
+      {
         "published_at": "2023-11-30T02:12:47Z",
         "published_day": "2023-11-30",
         "release": "0.1",
@@ -4819,7 +4825,7 @@
     ],
     "repo": "datasette-enrichments-re2",
     "repo_url": "https://github.com/datasette/datasette-enrichments-re2",
-    "total_releases": 2
+    "total_releases": 3
   },
   "datasette-enrichments-slow": {
     "description": "An enrichment on a slow loop to help debug progress bars",
@@ -14672,6 +14678,20 @@
     "repo": "pytest-unused-port",
     "repo_url": "https://github.com/simonw/pytest-unused-port",
     "total_releases": 2
+  },
+  "re2-pyodide": {
+    "description": "google-re2 compiled to WebAssembly for Pyodide",
+    "releases": [
+      {
+        "published_at": "2026-12-17T00:42:42Z",
+        "published_day": "2026-12-17",
+        "release": "v1.1.20261208",
+        "url": "https://github.com/simonw/re2-pyodide/releases/tag/v1.1.20261208"
+      }
+    ],
+    "repo": "re2-pyodide",
+    "repo_url": "https://github.com/simonw/re2-pyodide",
+    "total_releases": 1
   },
   "ready-for-datasette": {
     "description": "Tracking which Datasette plugins are ready for Datasette 1.0",

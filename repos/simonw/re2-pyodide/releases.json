@@ -1,0 +1,16 @@
+{
+  "description": "google-re2 compiled to WebAssembly for Pyodide",
+  "owner": "simonw",
+  "releases": [
+    {
+      "author": "simonw",
+      "published_at": "2026-12-17T00:42:42Z",
+      "published_day": "2026-12-17",
+      "release": "v1.1.20261208",
+      "url": "https://github.com/simonw/re2-pyodide/releases/tag/v1.1.20261208"
+    }
+  ],
+  "repo": "re2-pyodide",
+  "total_releases": 1,
+  "url": "https://github.com/simonw/re2-pyodide"
+}

@@ -22,6 +22,10 @@ This enrichment allows you to run a regular expression against a column and perf
 - Extract all matching results and store them as a JSON array in the specified column. If the regular expression uses named capture groups this will be an array of objects, otherwise it will be an array of strings.
 - Execute a regular expression with named capture groups and store the results in multiple columns, one for each of those named groups
 
+As you edit the pattern, a live preview shows the original text and proposed results for up to five selected rows without changing the table.
+
+To extract a single value, put parentheses around the part to keep. For example, `order-(\d+)` extracts `123` from `order-123`. Rows without a match keep their existing values in extraction modes.
+
 ## Development
 
 To set up this plugin locally, first checkout the code. Then create a new virtual environment:

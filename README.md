@@ -4,6 +4,10 @@ Currently working on [Datasette](https://datasette.io/), [LLM](https://llm.datas
 
 ### Recent releases
 <!-- recent_releases starts -->
+[datasette-enrichments-re2 0.2a0](https://github.com/datasette/datasette-enrichments-re2/releases/tag/0.2a0) - 2026-12-17
+
+[re2-pyodide v1.1.20261208](https://github.com/simonw/re2-pyodide/releases/tag/v1.1.20261208) - 2026-12-17
+
 [datasette-enrichments 0.7a0](https://github.com/datasette/datasette-enrichments/releases/tag/0.7a0) - 2026-12-16
 
 [datasette 1.0a49](https://github.com/simonw/datasette/releases/tag/1.0a49) - 2026-12-16
@@ -15,10 +19,6 @@ Currently working on [Datasette](https://datasette.io/), [LLM](https://llm.datas
 [datasette-secrets 0.3a1](https://github.com/datasette/datasette-secrets/releases/tag/0.3a1) - 2026-12-15
 
 [sqlite-utils 4.4](https://github.com/simonw/sqlite-utils/releases/tag/4.4) - 2026-12-14
-
-[datasette-auth-atproto 0.1](https://github.com/datasette/datasette-auth-atproto/releases/tag/0.1) - 2026-12-12
-
-[datasette-graphql 3.2a0](https://github.com/simonw/datasette-graphql/releases/tag/3.2a0) - 2026-12-11
 <!-- recent_releases ends -->
 More [recent releases](https://github.com/simonw/simonw/blob/main/releases.md)
 </td><td valign="top" width="34%">

@@ -1,8 +1,12 @@
 # Released projects
 
-Listing <!-- releases_count starts -->2,382<!-- releases_count ends --> releases across <!-- project_count starts -->416<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
+Listing <!-- releases_count starts -->2,384<!-- releases_count ends --> releases across <!-- project_count starts -->417<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
+* **[datasette-enrichments-re2](https://github.com/datasette/datasette-enrichments-re2)**: [0.2a0](https://github.com/datasette/datasette-enrichments-re2/releases/tag/0.2a0) - ([3 releases total](https://github.com/datasette/datasette-enrichments-re2/releases)) - 2026-12-17
+<br />Enrich data using regular expressions powered by re2
+* **[re2-pyodide](https://github.com/simonw/re2-pyodide)**: [v1.1.20261208](https://github.com/simonw/re2-pyodide/releases/tag/v1.1.20261208) - 2026-12-17
+<br />google-re2 compiled to WebAssembly for Pyodide
 * **[datasette-enrichments](https://github.com/datasette/datasette-enrichments)**: [0.7a0](https://github.com/datasette/datasette-enrichments/releases/tag/0.7a0) - ([23 releases total](https://github.com/datasette/datasette-enrichments/releases)) - 2026-12-16
 <br />Tools for running enrichments against data stored in Datasette
 * **[datasette](https://github.com/simonw/datasette)**: [1.0a49](https://github.com/simonw/datasette/releases/tag/1.0a49) - ([186 releases total](https://github.com/simonw/datasette/releases)) - 2026-12-16
@@ -529,8 +533,6 @@ Listing <!-- releases_count starts -->2,382<!-- releases_count ends --> releases
 <br />Datasette enrichment for evaluating templates in a Jinja sandbox
 * **[datasette-statistics](https://github.com/simonw/datasette-statistics)**: [0.2.1](https://github.com/simonw/datasette-statistics/releases/tag/0.2.1) - ([4 releases total](https://github.com/simonw/datasette-statistics/releases)) - 2023-11-30
 <br />SQL statistics functions for Datasette
-* **[datasette-enrichments-re2](https://github.com/datasette/datasette-enrichments-re2)**: [0.1](https://github.com/datasette/datasette-enrichments-re2/releases/tag/0.1) - ([2 releases total](https://github.com/datasette/datasette-enrichments-re2/releases)) - 2023-11-30
-<br />Enrich data using regular expressions powered by re2
 * **[datasette-pretty-json](https://github.com/simonw/datasette-pretty-json)**: [0.3](https://github.com/simonw/datasette-pretty-json/releases/tag/0.3) - ([3 releases total](https://github.com/simonw/datasette-pretty-json/releases)) - 2023-11-28
 <br />Datasette plugin that pretty-prints any column values that are valid JSON objects or arrays
 * **[datasette-sentry](https://github.com/simonw/datasette-sentry)**: [0.4](https://github.com/simonw/datasette-sentry/releases/tag/0.4) - ([7 releases total](https://github.com/simonw/datasette-sentry/releases)) - 2023-11-21
