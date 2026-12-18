@@ -4,7 +4,7 @@ Currently working on [Datasette](https://datasette.io/), [LLM](https://llm.datas
 
 ### Recent releases
 <!-- recent_releases starts -->
-[ijson-pyodide 3.6.0](https://github.com/simonw/ijson-pyodide/releases/tag/3.6.0) - 2026-12-18
+[ijson-pyodide 3.6.0.post1](https://github.com/simonw/ijson-pyodide/releases/tag/3.6.0.post1) - 2026-12-18
 
 [datasette-enrichments-json 0.1a0](https://github.com/datasette/datasette-enrichments-json/releases/tag/0.1a0) - 2026-12-18
 
