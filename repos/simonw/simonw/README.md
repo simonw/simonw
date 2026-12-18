@@ -4,6 +4,8 @@ Currently working on [Datasette](https://datasette.io/), [LLM](https://llm.datas
 
 ### Recent releases
 <!-- recent_releases starts -->
+[llm-openai-via-codex 0.1a1](https://github.com/simonw/llm-openai-via-codex/releases/tag/0.1a1) - 2026-12-18
+
 [datasette-enrichments-re2 0.2a0](https://github.com/datasette/datasette-enrichments-re2/releases/tag/0.2a0) - 2026-12-17
 
 [re2-pyodide v1.1.20261208](https://github.com/simonw/re2-pyodide/releases/tag/v1.1.20261208) - 2026-12-17
@@ -17,8 +19,6 @@ Currently working on [Datasette](https://datasette.io/), [LLM](https://llm.datas
 [datasette-agent-sandbox 0.1a0](https://github.com/datasette/datasette-agent-sandbox/releases/tag/0.1a0) - 2026-12-15
 
 [datasette-secrets 0.3a1](https://github.com/datasette/datasette-secrets/releases/tag/0.3a1) - 2026-12-15
-
-[sqlite-utils 4.4](https://github.com/simonw/sqlite-utils/releases/tag/4.4) - 2026-12-14
 <!-- recent_releases ends -->
 More [recent releases](https://github.com/simonw/simonw/blob/main/releases.md)
 </td><td valign="top" width="34%">

@@ -1,8 +1,10 @@
 # Released projects
 
-Listing <!-- releases_count starts -->2,385<!-- releases_count ends --> releases across <!-- project_count starts -->417<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
+Listing <!-- releases_count starts -->2,386<!-- releases_count ends --> releases across <!-- project_count starts -->418<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
+* **[datasette-import-from-url](https://github.com/datasette/datasette-import-from-url)**: [0.1a0](https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a0) - 2026-12-18
+<br />Import CSV, TSV and JSON into Datasette from a URL
 * **[llm-openai-via-codex](https://github.com/simonw/llm-openai-via-codex)**: [0.1a1](https://github.com/simonw/llm-openai-via-codex/releases/tag/0.1a1) - ([2 releases total](https://github.com/simonw/llm-openai-via-codex/releases)) - 2026-12-18
 <br />Access OpenAI models via an existing Codex subscription
 * **[datasette-enrichments-re2](https://github.com/datasette/datasette-enrichments-re2)**: [0.2a0](https://github.com/datasette/datasette-enrichments-re2/releases/tag/0.2a0) - ([3 releases total](https://github.com/datasette/datasette-enrichments-re2/releases)) - 2026-12-17

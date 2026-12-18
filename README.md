@@ -4,6 +4,8 @@ Currently working on [Datasette](https://datasette.io/), [LLM](https://llm.datas
 
 ### Recent releases
 <!-- recent_releases starts -->
+[datasette-import-from-url 0.1a0](https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a0) - 2026-12-18
+
 [llm-openai-via-codex 0.1a1](https://github.com/simonw/llm-openai-via-codex/releases/tag/0.1a1) - 2026-12-18
 
 [datasette-enrichments-re2 0.2a0](https://github.com/datasette/datasette-enrichments-re2/releases/tag/0.2a0) - 2026-12-17
@@ -17,8 +19,6 @@ Currently working on [Datasette](https://datasette.io/), [LLM](https://llm.datas
 [datasette-agent-sandbox-sprites 0.1a0](https://github.com/datasette/datasette-agent-sandbox-sprites/releases/tag/0.1a0) - 2026-12-15
 
 [datasette-agent-sandbox 0.1a0](https://github.com/datasette/datasette-agent-sandbox/releases/tag/0.1a0) - 2026-12-15
-
-[datasette-secrets 0.3a1](https://github.com/datasette/datasette-secrets/releases/tag/0.3a1) - 2026-12-15
 <!-- recent_releases ends -->
 More [recent releases](https://github.com/simonw/simonw/blob/main/releases.md)
 </td><td valign="top" width="34%">

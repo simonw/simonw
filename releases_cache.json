@@ -5871,6 +5871,20 @@
     "repo_url": "https://github.com/datasette/datasette-import",
     "total_releases": 3
   },
+  "datasette-import-from-url": {
+    "description": "Import CSV, TSV and JSON into Datasette from a URL",
+    "releases": [
+      {
+        "published_at": "2026-12-18T07:27:17Z",
+        "published_day": "2026-12-18",
+        "release": "0.1a0",
+        "url": "https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a0"
+      }
+    ],
+    "repo": "datasette-import-from-url",
+    "repo_url": "https://github.com/datasette/datasette-import-from-url",
+    "total_releases": 1
+  },
   "datasette-import-table": {
     "description": "Datasette plugin for importing tables from other Datasette instances",
     "releases": [
