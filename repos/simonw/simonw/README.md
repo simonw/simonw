@@ -4,6 +4,10 @@ Currently working on [Datasette](https://datasette.io/), [LLM](https://llm.datas
 
 ### Recent releases
 <!-- recent_releases starts -->
+[datasette-enrichments-json 0.1a0](https://github.com/datasette/datasette-enrichments-json/releases/tag/0.1a0) - 2026-12-18
+
+[datasette-unsafe-root-for-all 0.1a0](https://github.com/datasette/datasette-unsafe-root-for-all/releases/tag/0.1a0) - 2026-12-18
+
 [datasette-import-from-url 0.1a0](https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a0) - 2026-12-18
 
 [llm-openai-via-codex 0.1a1](https://github.com/simonw/llm-openai-via-codex/releases/tag/0.1a1) - 2026-12-18
@@ -15,10 +19,6 @@ Currently working on [Datasette](https://datasette.io/), [LLM](https://llm.datas
 [datasette-enrichments 0.7a0](https://github.com/datasette/datasette-enrichments/releases/tag/0.7a0) - 2026-12-16
 
 [datasette 1.0a49](https://github.com/simonw/datasette/releases/tag/1.0a49) - 2026-12-16
-
-[datasette-agent-sandbox-sprites 0.1a0](https://github.com/datasette/datasette-agent-sandbox-sprites/releases/tag/0.1a0) - 2026-12-15
-
-[datasette-agent-sandbox 0.1a0](https://github.com/datasette/datasette-agent-sandbox/releases/tag/0.1a0) - 2026-12-15
 <!-- recent_releases ends -->
 More [recent releases](https://github.com/simonw/simonw/blob/main/releases.md)
 </td><td valign="top" width="34%">

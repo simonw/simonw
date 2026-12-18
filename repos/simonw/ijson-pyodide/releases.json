@@ -1,0 +1,16 @@
+{
+  "description": "ijson with the YAJL C backend compiled to WebAssembly for Pyodide",
+  "owner": "simonw",
+  "releases": [
+    {
+      "author": "simonw",
+      "published_at": "2026-12-18T16:38:52Z",
+      "published_day": "2026-12-18",
+      "release": "3.6.0",
+      "url": "https://github.com/simonw/ijson-pyodide/releases/tag/3.6.0"
+    }
+  ],
+  "repo": "ijson-pyodide",
+  "total_releases": 1,
+  "url": "https://github.com/simonw/ijson-pyodide"
+}

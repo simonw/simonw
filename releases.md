@@ -1,8 +1,10 @@
 # Released projects
 
-Listing <!-- releases_count starts -->2,388<!-- releases_count ends --> releases across <!-- project_count starts -->420<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
+Listing <!-- releases_count starts -->2,389<!-- releases_count ends --> releases across <!-- project_count starts -->421<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
+* **[ijson-pyodide](https://github.com/simonw/ijson-pyodide)**: [3.6.0](https://github.com/simonw/ijson-pyodide/releases/tag/3.6.0) - 2026-12-18
+<br />ijson with the YAJL C backend compiled to WebAssembly for Pyodide
 * **[datasette-enrichments-json](https://github.com/datasette/datasette-enrichments-json)**: [0.1a0](https://github.com/datasette/datasette-enrichments-json/releases/tag/0.1a0) - 2026-12-18
 <br />Unpack JSON objects into columns and expand arrays into related tables in Datasette
 * **[datasette-unsafe-root-for-all](https://github.com/datasette/datasette-unsafe-root-for-all)**: [0.1a0](https://github.com/datasette/datasette-unsafe-root-for-all/releases/tag/0.1a0) - 2026-12-18
