@@ -1,5 +1,10 @@
 # datasette-enrichments-json
 
+[![PyPI](https://img.shields.io/pypi/v/datasette-enrichments-json.svg)](https://pypi.org/project/datasette-enrichments-json/)
+[![Changelog](https://img.shields.io/github/v/release/datasette/datasette-enrichments-json?include_prereleases&label=changelog)](https://github.com/datasette/datasette-enrichments-json/releases)
+[![Tests](https://github.com/datasette/datasette-enrichments-json/actions/workflows/test.yml/badge.svg)](https://github.com/datasette/datasette-enrichments-json/actions/workflows/test.yml)
+[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/datasette/datasette-enrichments-json/blob/main/LICENSE)
+
 Two [Datasette Enrichments](https://github.com/simonw/datasette-enrichments) for SQLite tables that contain JSON. **Unpack JSON** turns selected fields into typed columns. **Explode JSON arrays** puts each array item in its own row in a related table.
 
 ## Try it

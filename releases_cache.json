@@ -4717,6 +4717,20 @@
     "repo_url": "https://github.com/datasette/datasette-enrichments-jinja",
     "total_releases": 3
   },
+  "datasette-enrichments-json": {
+    "description": "Unpack JSON objects into columns and expand arrays into related tables in Datasette",
+    "releases": [
+      {
+        "published_at": "2026-12-18T15:39:53Z",
+        "published_day": "2026-12-18",
+        "release": "0.1a0",
+        "url": "https://github.com/datasette/datasette-enrichments-json/releases/tag/0.1a0"
+      }
+    ],
+    "repo": "datasette-enrichments-json",
+    "repo_url": "https://github.com/datasette/datasette-enrichments-json",
+    "total_releases": 1
+  },
   "datasette-enrichments-llm": {
     "description": "Enrich data by prompting LLMs",
     "releases": [
@@ -9488,6 +9502,20 @@
     "repo": "datasette-unsafe-expose-env",
     "repo_url": "https://github.com/simonw/datasette-unsafe-expose-env",
     "total_releases": 2
+  },
+  "datasette-unsafe-root-for-all": {
+    "description": "Extremely unsafe Datasette plugin that treats every request as root, including anonymous requests",
+    "releases": [
+      {
+        "published_at": "2026-12-18T15:33:37Z",
+        "published_day": "2026-12-18",
+        "release": "0.1a0",
+        "url": "https://github.com/datasette/datasette-unsafe-root-for-all/releases/tag/0.1a0"
+      }
+    ],
+    "repo": "datasette-unsafe-root-for-all",
+    "repo_url": "https://github.com/datasette/datasette-unsafe-root-for-all",
+    "total_releases": 1
   },
   "datasette-upgrade": {
     "description": "Upgrade Datasette instance configuration to handle new features",

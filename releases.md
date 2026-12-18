@@ -1,8 +1,12 @@
 # Released projects
 
-Listing <!-- releases_count starts -->2,386<!-- releases_count ends --> releases across <!-- project_count starts -->418<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
+Listing <!-- releases_count starts -->2,388<!-- releases_count ends --> releases across <!-- project_count starts -->420<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
+* **[datasette-enrichments-json](https://github.com/datasette/datasette-enrichments-json)**: [0.1a0](https://github.com/datasette/datasette-enrichments-json/releases/tag/0.1a0) - 2026-12-18
+<br />Unpack JSON objects into columns and expand arrays into related tables in Datasette
+* **[datasette-unsafe-root-for-all](https://github.com/datasette/datasette-unsafe-root-for-all)**: [0.1a0](https://github.com/datasette/datasette-unsafe-root-for-all/releases/tag/0.1a0) - 2026-12-18
+<br />Extremely unsafe Datasette plugin that treats every request as root, including anonymous requests
 * **[datasette-import-from-url](https://github.com/datasette/datasette-import-from-url)**: [0.1a0](https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a0) - 2026-12-18
 <br />Import CSV, TSV and JSON into Datasette from a URL
 * **[llm-openai-via-codex](https://github.com/simonw/llm-openai-via-codex)**: [0.1a1](https://github.com/simonw/llm-openai-via-codex/releases/tag/0.1a1) - ([2 releases total](https://github.com/simonw/llm-openai-via-codex/releases)) - 2026-12-18

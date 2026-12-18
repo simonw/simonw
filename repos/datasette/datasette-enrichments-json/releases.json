@@ -1,8 +1,16 @@
 {
   "description": "Unpack JSON objects into columns and expand arrays into related tables in Datasette",
   "owner": "datasette",
-  "releases": [],
+  "releases": [
+    {
+      "author": "simonw",
+      "published_at": "2026-12-18T15:39:53Z",
+      "published_day": "2026-12-18",
+      "release": "0.1a0",
+      "url": "https://github.com/datasette/datasette-enrichments-json/releases/tag/0.1a0"
+    }
+  ],
   "repo": "datasette-enrichments-json",
-  "total_releases": 0,
+  "total_releases": 1,
   "url": "https://github.com/datasette/datasette-enrichments-json"
 }
