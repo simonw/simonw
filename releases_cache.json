@@ -11413,6 +11413,12 @@
     "description": "ijson with the YAJL C backend compiled to WebAssembly for Pyodide",
     "releases": [
       {
+        "published_at": "2026-12-18T17:30:39Z",
+        "published_day": "2026-12-18",
+        "release": "3.6.0.post1",
+        "url": "https://github.com/simonw/ijson-pyodide/releases/tag/3.6.0.post1"
+      },
+      {
         "published_at": "2026-12-18T16:38:52Z",
         "published_day": "2026-12-18",
         "release": "3.6.0",
@@ -11421,7 +11427,7 @@
     ],
     "repo": "ijson-pyodide",
     "repo_url": "https://github.com/simonw/ijson-pyodide",
-    "total_releases": 1
+    "total_releases": 2
   },
   "image-diff": {
     "description": "CLI tool for comparing images",

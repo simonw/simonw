@@ -4,6 +4,8 @@ Currently working on [Datasette](https://datasette.io/), [LLM](https://llm.datas
 
 ### Recent releases
 <!-- recent_releases starts -->
+[ijson-pyodide 3.6.0](https://github.com/simonw/ijson-pyodide/releases/tag/3.6.0) - 2026-12-18
+
 [datasette-enrichments-json 0.1a0](https://github.com/datasette/datasette-enrichments-json/releases/tag/0.1a0) - 2026-12-18
 
 [datasette-unsafe-root-for-all 0.1a0](https://github.com/datasette/datasette-unsafe-root-for-all/releases/tag/0.1a0) - 2026-12-18
@@ -17,8 +19,6 @@ Currently working on [Datasette](https://datasette.io/), [LLM](https://llm.datas
 [re2-pyodide v1.1.20261208](https://github.com/simonw/re2-pyodide/releases/tag/v1.1.20261208) - 2026-12-17
 
 [datasette-enrichments 0.7a0](https://github.com/datasette/datasette-enrichments/releases/tag/0.7a0) - 2026-12-16
-
-[datasette 1.0a49](https://github.com/simonw/datasette/releases/tag/1.0a49) - 2026-12-16
 <!-- recent_releases ends -->
 More [recent releases](https://github.com/simonw/simonw/blob/main/releases.md)
 </td><td valign="top" width="34%">
