@@ -29,6 +29,14 @@ To run a prompt against one of those models:
 llm -m openai-codex/gpt-5.5 'Generate an SVG of a pelican riding a bicycle'
 ```
 
+Use `-o reasoning_effort` to set the reasoning level for a prompt.
+
+```bash
+llm -m openai-codex/gpt-5.5 -o reasoning_effort high 'Generate an SVG of a pelican riding a bicycle'
+```
+
+The plugin accepts `none`, `low`, `medium`, `high`, `xhigh` and `max`. [Supported levels vary by model](https://developers.openai.com/api/docs/guides/reasoning/#reasoning-effort). Omit the option to use the model's default. Setting `none` explicitly requests no reasoning.
+
 ## Development
 
 To set up this plugin locally, first checkout the code. Run the tests using `uv`:

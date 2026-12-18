@@ -13727,6 +13727,12 @@
     "description": "Access OpenAI models via an existing Codex subscription",
     "releases": [
       {
+        "published_at": "2026-12-18T07:10:13Z",
+        "published_day": "2026-12-18",
+        "release": "0.1a1",
+        "url": "https://github.com/simonw/llm-openai-via-codex/releases/tag/0.1a1"
+      },
+      {
         "published_at": "2026-04-23T19:22:29Z",
         "published_day": "2026-04-23",
         "release": "0.1a0",
@@ -13735,7 +13741,7 @@
     ],
     "repo": "llm-openai-via-codex",
     "repo_url": "https://github.com/simonw/llm-openai-via-codex",
-    "total_releases": 1
+    "total_releases": 2
   },
   "llm-openrouter": {
     "description": "LLM plugin for models hosted by OpenRouter",

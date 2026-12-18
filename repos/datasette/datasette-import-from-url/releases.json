@@ -1,0 +1,8 @@
+{
+  "description": "Import CSV, TSV and JSON into Datasette from a URL",
+  "owner": "datasette",
+  "releases": [],
+  "repo": "datasette-import-from-url",
+  "total_releases": 0,
+  "url": "https://github.com/datasette/datasette-import-from-url"
+}

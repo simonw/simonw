@@ -1,8 +1,10 @@
 # Released projects
 
-Listing <!-- releases_count starts -->2,384<!-- releases_count ends --> releases across <!-- project_count starts -->417<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
+Listing <!-- releases_count starts -->2,385<!-- releases_count ends --> releases across <!-- project_count starts -->417<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
+* **[llm-openai-via-codex](https://github.com/simonw/llm-openai-via-codex)**: [0.1a1](https://github.com/simonw/llm-openai-via-codex/releases/tag/0.1a1) - ([2 releases total](https://github.com/simonw/llm-openai-via-codex/releases)) - 2026-12-18
+<br />Access OpenAI models via an existing Codex subscription
 * **[datasette-enrichments-re2](https://github.com/datasette/datasette-enrichments-re2)**: [0.2a0](https://github.com/datasette/datasette-enrichments-re2/releases/tag/0.2a0) - ([3 releases total](https://github.com/datasette/datasette-enrichments-re2/releases)) - 2026-12-17
 <br />Enrich data using regular expressions powered by re2
 * **[re2-pyodide](https://github.com/simonw/re2-pyodide)**: [v1.1.20261208](https://github.com/simonw/re2-pyodide/releases/tag/v1.1.20261208) - 2026-12-17
@@ -173,8 +175,6 @@ Listing <!-- releases_count starts -->2,384<!-- releases_count ends --> releases
 <br />Generate images in Datasette Agent
 * **[datasette-referrer-policy](https://github.com/datasette/datasette-referrer-policy)**: [0.1](https://github.com/datasette/datasette-referrer-policy/releases/tag/0.1) - 2026-05-05
 <br />Set the Referrer-Policy header for a Datasette site
-* **[llm-openai-via-codex](https://github.com/simonw/llm-openai-via-codex)**: [0.1a0](https://github.com/simonw/llm-openai-via-codex/releases/tag/0.1a0) - 2026-04-23
-<br />Access OpenAI models via an existing Codex subscription
 * **[datasette-public](https://github.com/datasette/datasette-public)**: [0.4a1](https://github.com/datasette/datasette-public/releases/tag/0.4a1) - ([14 releases total](https://github.com/datasette/datasette-public/releases)) - 2026-04-17
 <br />Make selected Datasette databases and tables visible to the public
 * **[datasette-gzip](https://github.com/simonw/datasette-gzip)**: [0.3](https://github.com/simonw/datasette-gzip/releases/tag/0.3) - ([3 releases total](https://github.com/simonw/datasette-gzip/releases)) - 2026-04-09
