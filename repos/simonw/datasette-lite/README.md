@@ -260,6 +260,12 @@ A parameter that cannot be applied - a table or column that does not exist, a co
 
 `?label=` sets Datasette's `label_column` for the table. The other table configuration, such as hiding a relationship or choosing which extra columns its pills show, is available through the `?s.` configuration parameter described below.
 
+## Starting with an empty SQLite file
+
+Use [`?data=1`](https://lite.datasette.io/?data=1) to skip the default databases and start with a single empty, writable SQLite file called `data.db`. This is the same database that Datasette Lite uses for CSV, JSON, Parquet and SQL imports.
+
+The file lives in Pyodide's temporary filesystem. To save your changes before reloading or closing the tab, [start with export enabled](https://lite.datasette.io/?data=1&export=1#/data) and choose **Export this database** from **Database actions**.
+
 ## Starting with just an in-memory database
 
 To skip loading the default databases and just provide `/_memory` - useful for demonstrating plugins - pass `?memory=1`, for example:
