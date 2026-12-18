@@ -1,0 +1,16 @@
+{
+  "description": "Search Socrata open data portals and import datasets into Datasette",
+  "owner": "datasette",
+  "releases": [
+    {
+      "author": "simonw",
+      "published_at": "2026-12-18T19:54:46Z",
+      "published_day": "2026-12-18",
+      "release": "0.1a0",
+      "url": "https://github.com/datasette/datasette-open-data-search/releases/tag/0.1a0"
+    }
+  ],
+  "repo": "datasette-open-data-search",
+  "total_releases": 1,
+  "url": "https://github.com/datasette/datasette-open-data-search"
+}

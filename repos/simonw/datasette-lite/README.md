@@ -195,6 +195,14 @@ Some examples to try out:
 - [Global Power Plants](https://lite.datasette.io/?url=https://datasette.io/global-power-plants.db) - 33,000 power plants around the world
 - [United States members of congress](https://lite.datasette.io/?url=https://datasette.io/legislators.db) - the example database from the [Learn SQL with Datasette](https://datasette.io/tutorials/learn-sql) tutorial
 
+## Exporting a SQLite database
+
+Add `?export=1` to enable the built-in export plugin. On a database page, open **Database actions** and choose **Export this database** to download a timestamped SQLite file. [Try it with the content database](https://lite.datasette.io/?export=1#/content).
+
+The snapshot includes changes you made in the browser. You can also use this to turn imported data into a SQLite file by exporting the `data` database after loading CSV, JSON, Parquet or SQL. Export before reloading or closing the tab to keep your changes.
+
+You don't need `?root=1` or a separate plugin install. Export respects Datasette's download permissions and is unavailable for in-memory databases such as `_memory`. The browser needs enough memory for a temporary copy of the database.
+
 ## Loading Parquet
 
 To load a Parquet file, pass a URL to `?parquet=`.
@@ -315,6 +323,10 @@ Plugins that load their own JavaScript and CSS now work, as do plugins that acce
 
 Because Datasette Lite runs a preview release of Datasette by default, `?install=` also picks the most recent preview release of each plugin - that is where plugin authors publish support for the Datasette alphas. Some plugins do not work with the latest alpha yet. If one misbehaves, add `?ref=stable` to run it against the stable Datasette release, which installs the plugin's stable release too.
 
+Some packages have a Python implementation and an optional C extension, but only publish platform-specific wheels. If Pyodide and PyPI have no compatible wheel for a plugin or one of its dependencies, Lite asks micropip to look in [its own wheel index](wheels/) for a compatible build. This works with both `?install=` and **Manage plugins**. If the package starts publishing a compatible wheel on PyPI, Lite picks it up automatically.
+
+To add another fallback to your own copy of Lite, put a tested pure Python wheel in `wheels/` and run `uv run wheels/build-index.py`. Serve the generated HTML files alongside the wheels. These follow the [Simple Repository API](https://packaging.python.org/en/latest/specifications/simple-repository-api/) and include SHA-256 hashes. To reproduce the included [aiocsv](https://pypi.org/project/aiocsv/) wheel, run `uv run wheels/build-aiocsv.py`. Its [build script](wheels/build-aiocsv.py) verifies the source archive from PyPI and omits the optional C extension.
+
 ### The Manage plugins dialog
 
 Datasette's menu - the icon at the top right of every page - has a **Manage plugins** item. It opens a dialog that lists the plugins that are installed, with a checkbox next to each one that you can untick to remove it, some suggested plugins to tick, and a text box for the name of any other plugin. That box accepts anything `?install=` does, such as `plugin-name==0.3` for a specific version.
@@ -422,6 +434,8 @@ uv run --python 3.12 \
 - `tests/test_url_patterns.py` - every supported `?` option and `#` URL pattern, using the small files in `tests/fixtures/`.
 - `tests/test_plugins_and_post.py` - JavaScript (core and plugins), POST forms, CSRF, sign-in, uploads, downloads, the 1.0 alpha write API, multiple tabs, other pages open on the same origin, worker failures, a cross-origin page in the iframe and service worker restarts.
 - `tests/test_manage_plugins.py` - the Manage plugins dialog: installing and removing plugins in the running Datasette, and starting again in a new worker when that is not possible.
+- `tests/test_wheel_fallback.py` - when Lite should use a local pure Python wheel for a plugin dependency.
+- `tests/test_export_database.py` - downloading SQLite snapshots with `?export=1`, including edits made in the browser.
 - `tests/test_streaming.py` - responses that arrive over time, using the plugin in `tests/plugins/`.
 
 Tests that download from third-party hosts beyond Pyodide, PyPI and the default databases are marked `network`; skip them with `-m "not network"`. To use an existing Chromium binary set `CHROMIUM_EXECUTABLE=/path/to/chrome`. If the browser needs an HTTPS proxy set `DATASETTE_LITE_TEST_PROXY` (or `HTTPS_PROXY`).

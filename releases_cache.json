@@ -5889,6 +5889,12 @@
     "description": "Import CSV, TSV and JSON into Datasette from a URL",
     "releases": [
       {
+        "published_at": "2026-12-18T19:58:31Z",
+        "published_day": "2026-12-18",
+        "release": "0.1a1",
+        "url": "https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a1"
+      },
+      {
         "published_at": "2026-12-18T07:27:17Z",
         "published_day": "2026-12-18",
         "release": "0.1a0",
@@ -5897,7 +5903,7 @@
     ],
     "repo": "datasette-import-from-url",
     "repo_url": "https://github.com/datasette/datasette-import-from-url",
-    "total_releases": 1
+    "total_releases": 2
   },
   "datasette-import-table": {
     "description": "Datasette plugin for importing tables from other Datasette instances",
@@ -6971,6 +6977,20 @@
     ],
     "repo": "datasette-oauth",
     "repo_url": "https://github.com/datasette/datasette-oauth",
+    "total_releases": 1
+  },
+  "datasette-open-data-search": {
+    "description": "Search Socrata open data portals and import datasets into Datasette",
+    "releases": [
+      {
+        "published_at": "2026-12-18T19:54:46Z",
+        "published_day": "2026-12-18",
+        "release": "0.1a0",
+        "url": "https://github.com/datasette/datasette-open-data-search/releases/tag/0.1a0"
+      }
+    ],
+    "repo": "datasette-open-data-search",
+    "repo_url": "https://github.com/datasette/datasette-open-data-search",
     "total_releases": 1
   },
   "datasette-openai": {

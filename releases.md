@@ -1,16 +1,18 @@
 # Released projects
 
-Listing <!-- releases_count starts -->2,390<!-- releases_count ends --> releases across <!-- project_count starts -->421<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
+Listing <!-- releases_count starts -->2,392<!-- releases_count ends --> releases across <!-- project_count starts -->422<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
+* **[datasette-import-from-url](https://github.com/datasette/datasette-import-from-url)**: [0.1a1](https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a1) - ([2 releases total](https://github.com/datasette/datasette-import-from-url/releases)) - 2026-12-18
+<br />Import CSV, TSV and JSON into Datasette from a URL
+* **[datasette-open-data-search](https://github.com/datasette/datasette-open-data-search)**: [0.1a0](https://github.com/datasette/datasette-open-data-search/releases/tag/0.1a0) - 2026-12-18
+<br />Search Socrata open data portals and import datasets into Datasette
 * **[ijson-pyodide](https://github.com/simonw/ijson-pyodide)**: [3.6.0.post1](https://github.com/simonw/ijson-pyodide/releases/tag/3.6.0.post1) - ([2 releases total](https://github.com/simonw/ijson-pyodide/releases)) - 2026-12-18
 <br />ijson with the YAJL C backend compiled to WebAssembly for Pyodide
 * **[datasette-enrichments-json](https://github.com/datasette/datasette-enrichments-json)**: [0.1a0](https://github.com/datasette/datasette-enrichments-json/releases/tag/0.1a0) - 2026-12-18
 <br />Unpack JSON objects into columns and expand arrays into related tables in Datasette
 * **[datasette-unsafe-root-for-all](https://github.com/datasette/datasette-unsafe-root-for-all)**: [0.1a0](https://github.com/datasette/datasette-unsafe-root-for-all/releases/tag/0.1a0) - 2026-12-18
 <br />Extremely unsafe Datasette plugin that treats every request as root, including anonymous requests
-* **[datasette-import-from-url](https://github.com/datasette/datasette-import-from-url)**: [0.1a0](https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a0) - 2026-12-18
-<br />Import CSV, TSV and JSON into Datasette from a URL
 * **[llm-openai-via-codex](https://github.com/simonw/llm-openai-via-codex)**: [0.1a1](https://github.com/simonw/llm-openai-via-codex/releases/tag/0.1a1) - ([2 releases total](https://github.com/simonw/llm-openai-via-codex/releases)) - 2026-12-18
 <br />Access OpenAI models via an existing Codex subscription
 * **[datasette-enrichments-re2](https://github.com/datasette/datasette-enrichments-re2)**: [0.2a0](https://github.com/datasette/datasette-enrichments-re2/releases/tag/0.2a0) - ([3 releases total](https://github.com/datasette/datasette-enrichments-re2/releases)) - 2026-12-17

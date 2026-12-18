@@ -4,21 +4,21 @@ Currently working on [Datasette](https://datasette.io/), [LLM](https://llm.datas
 
 ### Recent releases
 <!-- recent_releases starts -->
+[datasette-import-from-url 0.1a1](https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a1) - 2026-12-18
+
+[datasette-open-data-search 0.1a0](https://github.com/datasette/datasette-open-data-search/releases/tag/0.1a0) - 2026-12-18
+
 [ijson-pyodide 3.6.0.post1](https://github.com/simonw/ijson-pyodide/releases/tag/3.6.0.post1) - 2026-12-18
 
 [datasette-enrichments-json 0.1a0](https://github.com/datasette/datasette-enrichments-json/releases/tag/0.1a0) - 2026-12-18
 
 [datasette-unsafe-root-for-all 0.1a0](https://github.com/datasette/datasette-unsafe-root-for-all/releases/tag/0.1a0) - 2026-12-18
 
-[datasette-import-from-url 0.1a0](https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a0) - 2026-12-18
-
 [llm-openai-via-codex 0.1a1](https://github.com/simonw/llm-openai-via-codex/releases/tag/0.1a1) - 2026-12-18
 
 [datasette-enrichments-re2 0.2a0](https://github.com/datasette/datasette-enrichments-re2/releases/tag/0.2a0) - 2026-12-17
 
 [re2-pyodide v1.1.20261208](https://github.com/simonw/re2-pyodide/releases/tag/v1.1.20261208) - 2026-12-17
-
-[datasette-enrichments 0.7a0](https://github.com/datasette/datasette-enrichments/releases/tag/0.7a0) - 2026-12-16
 <!-- recent_releases ends -->
 More [recent releases](https://github.com/simonw/simonw/blob/main/releases.md)
 </td><td valign="top" width="34%">
