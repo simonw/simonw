@@ -12,7 +12,7 @@ More about this project:
 
 ## Embed Datasette Lite in another page
 
-The [web component preview](npm/README.md) packages `<datasette-lite>` with Pyodide, Datasette and SQLite. You can build a self-contained static site, import the component into an npm project, or query it from JavaScript.
+Try the [two-line HTML example](npm/README.md#two-line-embed-from-unpkg) to explore the Central Park Squirrel Census on your own page. The [datasette-lite npm package](https://www.npmjs.com/package/datasette-lite) includes Pyodide, Datasette and SQLite. You can build a self-contained static site, import the component into an npm project, or query it from JavaScript.
 
 ## How this works
 
