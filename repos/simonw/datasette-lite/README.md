@@ -10,6 +10,10 @@ More about this project:
 - [Joining CSV files in your browser using Datasette Lite](https://simonwillison.net/2022/Jun/20/datasette-lite-csvs/)
 - [Plugin support for Datasette Lite](https://simonwillison.net/2022/Aug/17/datasette-lite-plugins/)
 
+## Embed Datasette Lite in another page
+
+The [web component preview](npm/README.md) packages `<datasette-lite>` with Pyodide, Datasette and SQLite. You can build a self-contained static site, import the component into an npm project, or query it from JavaScript.
+
 ## How this works
 
 Datasette Lite runs the full server-side Datasette Python web application directly in your browser, using the [Pyodide](https://pyodide.org) build of Python compiled to WebAssembly.

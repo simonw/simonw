@@ -1,8 +1,10 @@
 # Released projects
 
-Listing <!-- releases_count starts -->2,392<!-- releases_count ends --> releases across <!-- project_count starts -->422<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
+Listing <!-- releases_count starts -->2,393<!-- releases_count ends --> releases across <!-- project_count starts -->423<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
+* **[datasette-lite](https://github.com/simonw/datasette-lite)**: [Datasette Lite v0.1.0-alpha.1](https://github.com/simonw/datasette-lite/releases/tag/v0.1.0-alpha.1) - 2026-12-19
+<br />Datasette running in your browser using WebAssembly and Pyodide
 * **[datasette-import-from-url](https://github.com/datasette/datasette-import-from-url)**: [0.1a1](https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a1) - ([2 releases total](https://github.com/datasette/datasette-import-from-url/releases)) - 2026-12-18
 <br />Import CSV, TSV and JSON into Datasette from a URL
 * **[datasette-open-data-search](https://github.com/datasette/datasette-open-data-search)**: [0.1a0](https://github.com/datasette/datasette-open-data-search/releases/tag/0.1a0) - 2026-12-18

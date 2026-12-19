@@ -6451,6 +6451,20 @@
     "repo_url": "https://github.com/simonw/datasette-leaflet-geojson",
     "total_releases": 8
   },
+  "datasette-lite": {
+    "description": "Datasette running in your browser using WebAssembly and Pyodide",
+    "releases": [
+      {
+        "published_at": "2026-12-19T08:07:55Z",
+        "published_day": "2026-12-19",
+        "release": "Datasette Lite v0.1.0-alpha.1",
+        "url": "https://github.com/simonw/datasette-lite/releases/tag/v0.1.0-alpha.1"
+      }
+    ],
+    "repo": "datasette-lite",
+    "repo_url": "https://github.com/simonw/datasette-lite",
+    "total_releases": 1
+  },
   "datasette-llama-server": {
     "description": "Run llama.cpp llama-server inside Datasette",
     "releases": [
