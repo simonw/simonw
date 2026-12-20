@@ -4,7 +4,7 @@ Currently working on [Datasette](https://datasette.io/), [LLM](https://llm.datas
 
 ### Recent releases
 <!-- recent_releases starts -->
-[datasette-lite Datasette Lite v0.1.0-alpha.2](https://github.com/simonw/datasette-lite/releases/tag/v0.1.0-alpha.2) - 2026-12-19
+[datasette-lite Datasette Lite v0.1.0-alpha.3](https://github.com/simonw/datasette-lite/releases/tag/v0.1.0-alpha.3) - 2026-12-20
 
 [datasette-import-from-url 0.1a1](https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a1) - 2026-12-18
 
