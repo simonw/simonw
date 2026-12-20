@@ -16,7 +16,17 @@ This plugin requires Python 3.11 or later and Datasette 1.0a40 or later. Install
 datasette install datasette-unsafe-root-for-all
 ```
 
-The plugin takes effect when Datasette starts. It requires no configuration.
+The plugin takes effect when Datasette starts.
+
+## Usage
+
+This plugin treats every request as coming from an actor `{"id": "root"}`. This is not enough to grant root access to every request though - Datasette also requires the `--root` option to activate the permission code that allows all actions for root.
+
+That means you need to run Datasette like this, even with the plugin installed:
+
+```bash
+datasette --root data.db
+```
 
 ## Development
 
