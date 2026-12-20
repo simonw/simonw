@@ -6455,6 +6455,12 @@
     "description": "Datasette running in your browser using WebAssembly and Pyodide",
     "releases": [
       {
+        "published_at": "2026-12-20T22:10:09Z",
+        "published_day": "2026-12-20",
+        "release": "Datasette Lite v0.1.0-alpha.3",
+        "url": "https://github.com/simonw/datasette-lite/releases/tag/v0.1.0-alpha.3"
+      },
+      {
         "published_at": "2026-12-19T15:01:31Z",
         "published_day": "2026-12-19",
         "release": "Datasette Lite v0.1.0-alpha.2",
@@ -6469,7 +6475,7 @@
     ],
     "repo": "datasette-lite",
     "repo_url": "https://github.com/simonw/datasette-lite",
-    "total_releases": 2
+    "total_releases": 3
   },
   "datasette-llama-server": {
     "description": "Run llama.cpp llama-server inside Datasette",

@@ -49,7 +49,7 @@ Or for a specific release pass the version number as `?ref=`:
 - https://lite.datasette.io/?ref=0.64.2
 - https://lite.datasette.io/?ref=1.0a11
 
-`?ref=pre` used to be how you asked for a preview release. It still works, and is now the same as leaving `?ref=` out.
+`?ref=pre` selects the default release.
 
 ### Unreleased code: a branch, tag or commit
 
@@ -329,7 +329,7 @@ Datasette has a number of [plugins](https://datasette.io/plugins) that enable ne
 
 You can install plugins into Datasette Lite by adding one or more `?install=name-of-plugin` parameters to the URL.
 
-Plugins that load their own JavaScript and CSS now work, as do plugins that accept POST requests - for example [datasette-cluster-map](https://datasette.io/plugins/datasette-cluster-map), [datasette-vega](https://datasette.io/plugins/datasette-vega), [datasette-write](https://datasette.io/plugins/datasette-write), [datasette-edit-schema](https://datasette.io/plugins/datasette-edit-schema), [datasette-upload-csvs](https://datasette.io/plugins/datasette-upload-csvs) and [datasette-auth-passwords](https://datasette.io/plugins/datasette-auth-passwords). Plugins need to be pure Python (or available as Pyodide packages) and must not require threads or subprocesses.
+Datasette Lite supports plugins that load their own JavaScript and CSS or accept POST requests - for example [datasette-cluster-map](https://datasette.io/plugins/datasette-cluster-map), [datasette-vega](https://datasette.io/plugins/datasette-vega), [datasette-write](https://datasette.io/plugins/datasette-write), [datasette-edit-schema](https://datasette.io/plugins/datasette-edit-schema), [datasette-upload-csvs](https://datasette.io/plugins/datasette-upload-csvs) and [datasette-auth-passwords](https://datasette.io/plugins/datasette-auth-passwords). Plugins need to be pure Python (or available as Pyodide packages) and must not require threads or subprocesses.
 
 Because Datasette Lite runs a preview release of Datasette by default, `?install=` also picks the most recent preview release of each plugin - that is where plugin authors publish support for the Datasette alphas. Some plugins do not work with the latest alpha yet. If one misbehaves, add `?ref=stable` to run it against the stable Datasette release, which installs the plugin's stable release too.
 
@@ -440,7 +440,7 @@ uv run --python 3.12 \
   python -m pytest
 ```
 - `tests/test_bridge.py` - fast pure-Python tests of the ASGI bridge, cookie jar and `base_url` workarounds, extracted from `webworker.js`. Install `datasette` to also run them against a real Datasette.
-- `tests/test_datasette_lite.py` - the original browser tests, loading the default databases.
+- `tests/test_datasette_lite.py` - browser tests with the default databases.
 - `tests/test_url_patterns.py` - every supported `?` option and `#` URL pattern, using the small files in `tests/fixtures/`.
 - `tests/test_plugins_and_post.py` - JavaScript (core and plugins), POST forms, CSRF, sign-in, uploads, downloads, the 1.0 alpha write API, multiple tabs, other pages open on the same origin, worker failures, a cross-origin page in the iframe and service worker restarts.
 - `tests/test_manage_plugins.py` - the Manage plugins dialog: installing and removing plugins in the running Datasette, and starting again in a new worker when that is not possible.
