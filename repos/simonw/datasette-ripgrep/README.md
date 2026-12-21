@@ -52,20 +52,19 @@ The `"path"` configuration is required. Optional extra configuration options are
 
 ## Development
 
-To set up this plugin locally, first checkout the code. Then create a new virtual environment:
+Install [ripgrep](https://github.com/BurntSushi/ripgrep#installation) so the `rg` executable is on your path. The search tests will be skipped if it is missing.
 
-    cd datasette-ripgrep
-    python3 -mvenv venv
-    source venv/bin/activate
+From a checkout, use [uv](https://docs.astral.sh/uv/) to confirm the plugin is installed and run the tests:
 
-Or if you are using `pipenv`:
+```bash
+cd datasette-ripgrep
+uv run datasette plugins
+uv run pytest
+```
 
-    pipenv shell
+Alternatively, in a Python 3.11 or newer virtual environment with pip 25.1 or newer:
 
-Now install the dependencies and tests:
-
-    pip install -e '.[test]'
-
-To run the tests:
-
-    pytest
+```bash
+pip install -e . --group dev
+python -m pytest
+```
