@@ -178,7 +178,11 @@ for dirname, _ in subdirs_with_dates:
             readme_path.write_text('\n'.join(new_lines))
 
 ]]]-->
-## 103 research projects
+## 104 research projects
+
+### [Fetching and streaming user-provided URLs with safehttpx](https://github.com/simonw/research/tree/main/safehttpx-evaluation#readme) (2026-12-21 04:55)
+
+Testing [safehttpx 0.2.3](https://pypi.org/project/safehttpx/0.2.3/) found that its GET helpers validate and pin public IPs, mitigating DNS rebinding, but buffer entire responses and may send locally private hostnames to Google DNS when local resolution returns only private addresses. For a 128 MiB response, GET peaked around 345–354 MiB of memory, while streaming with [HTTPX2](https://pydantic.dev/docs/httpx2/guides/async/) stayed near 44 MiB; a separate 1 GiB HTTPS stream increased peak memory by just 5.2 MiB. For large user-provided downloads, the project recommends combining safehttpx address validation and pinned transport with HTTPX2 streaming, plus application-enforced byte and time limits, redirect revalidation, and network-level restrictions. All 112 simulated-DNS and local-server tests passed across Python 3.11–3.15.
 
 ### [`parse_number()` as a SQLite extension: C vs Rust](https://github.com/simonw/research/tree/main/sqlite-parse-number-c-vs-rust#readme) (2026-11-08 22:26)
 
