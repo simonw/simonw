@@ -1,8 +1,14 @@
 # Released projects
 
-Listing <!-- releases_count starts -->2,395<!-- releases_count ends --> releases across <!-- project_count starts -->423<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
+Listing <!-- releases_count starts -->2,398<!-- releases_count ends --> releases across <!-- project_count starts -->423<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
+* **[datasette-export-database](https://github.com/datasette/datasette-export-database)**: [0.3a3](https://github.com/datasette/datasette-export-database/releases/tag/0.3a3) - ([8 releases total](https://github.com/datasette/datasette-export-database/releases)) - 2026-12-22
+<br />Export a copy of a mutable SQLite database on demand
+* **[llm-anthropic](https://github.com/simonw/llm-anthropic)**: [0.32](https://github.com/simonw/llm-anthropic/releases/tag/0.32) - ([30 releases total](https://github.com/simonw/llm-anthropic/releases)) - 2026-12-22
+<br />LLM access to models by Anthropic, including the Claude series
+* **[asgi-gzip](https://github.com/simonw/asgi-gzip)**: [0.4](https://github.com/simonw/asgi-gzip/releases/tag/0.4) - ([4 releases total](https://github.com/simonw/asgi-gzip/releases)) - 2026-12-22
+<br />gzip middleware for ASGI applications, extracted from Starlette
 * **[datasette-lite](https://github.com/simonw/datasette-lite)**: [Datasette Lite v0.1.0-alpha.3](https://github.com/simonw/datasette-lite/releases/tag/v0.1.0-alpha.3) - ([3 releases total](https://github.com/simonw/datasette-lite/releases)) - 2026-12-20
 <br />Datasette running in your browser using WebAssembly and Pyodide
 * **[datasette-import-from-url](https://github.com/datasette/datasette-import-from-url)**: [0.1a1](https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a1) - ([2 releases total](https://github.com/datasette/datasette-import-from-url/releases)) - 2026-12-18
@@ -85,8 +91,6 @@ Listing <!-- releases_count starts -->2,395<!-- releases_count ends --> releases
 <br />Datasette plugin for visualizing data using Vega
 * **[datasette-leaflet](https://github.com/simonw/datasette-leaflet)**: [0.3](https://github.com/simonw/datasette-leaflet/releases/tag/0.3) - ([5 releases total](https://github.com/simonw/datasette-leaflet/releases)) - 2026-11-13
 <br />Datasette plugin adding the Leaflet JavaScript library
-* **[llm-anthropic](https://github.com/simonw/llm-anthropic)**: [0.31](https://github.com/simonw/llm-anthropic/releases/tag/0.31) - ([29 releases total](https://github.com/simonw/llm-anthropic/releases)) - 2026-11-09
-<br />LLM access to models by Anthropic, including the Claude series
 * **[sqlite-dateutil](https://github.com/simonw/sqlite-dateutil)**: [0.1a0](https://github.com/simonw/sqlite-dateutil/releases/tag/0.1a0) - 2026-11-08
 <br />A SQLite C extension imitating Python's dateutil library
 * **[battledrones](https://github.com/simonw/battledrones)**: [v14: Compass Rose, a four player map](https://github.com/simonw/battledrones/releases/tag/v14) - ([14 releases total](https://github.com/simonw/battledrones/releases)) - 2026-10-24
@@ -161,8 +165,6 @@ Listing <!-- releases_count starts -->2,395<!-- releases_count ends --> releases
 <br />A simple database migration system for SQLite, based on sqlite-utils
 * **[llm-coding-agent](https://github.com/simonw/llm-coding-agent)**: [0.1a0](https://github.com/simonw/llm-coding-agent/releases/tag/0.1a0) - 2026-07-02
 <br />A coding agent built on LLM
-* **[datasette-export-database](https://github.com/datasette/datasette-export-database)**: [0.3a2](https://github.com/datasette/datasette-export-database/releases/tag/0.3a2) - ([7 releases total](https://github.com/datasette/datasette-export-database/releases)) - 2026-06-25
-<br />Export a copy of a mutable SQLite database on demand
 * **[datasette-acl](https://github.com/datasette/datasette-acl)**: [0.6a0](https://github.com/datasette/datasette-acl/releases/tag/0.6a0) - ([13 releases total](https://github.com/datasette/datasette-acl/releases)) - 2026-06-18
 <br />Advanced permission management for Datasette
 * **[datasette-tailscale](https://github.com/datasette/datasette-tailscale)**: [0.1a0](https://github.com/datasette/datasette-tailscale/releases/tag/0.1a0) - 2026-06-16
@@ -191,8 +193,6 @@ Listing <!-- releases_count starts -->2,395<!-- releases_count ends --> releases
 <br />Make selected Datasette databases and tables visible to the public
 * **[datasette-gzip](https://github.com/simonw/datasette-gzip)**: [0.3](https://github.com/simonw/datasette-gzip/releases/tag/0.3) - ([3 releases total](https://github.com/simonw/datasette-gzip/releases)) - 2026-04-09
 <br />Add gzip compression to Datasette
-* **[asgi-gzip](https://github.com/simonw/asgi-gzip)**: [0.3](https://github.com/simonw/asgi-gzip/releases/tag/0.3) - ([3 releases total](https://github.com/simonw/asgi-gzip/releases)) - 2026-04-09
-<br />gzip middleware for ASGI applications, extracted from Starlette
 * **[datasette-turnstile](https://github.com/simonw/datasette-turnstile)**: [0.1a3](https://github.com/simonw/datasette-turnstile/releases/tag/0.1a3) - ([4 releases total](https://github.com/simonw/datasette-turnstile/releases)) - 2026-04-08
 <br />Configurable CAPTCHAs for Datasette paths using Cloudflare Turnstile
 * **[datasette-template-sql](https://github.com/simonw/datasette-template-sql)**: [1.0.3](https://github.com/simonw/datasette-template-sql/releases/tag/1.0.3) - ([5 releases total](https://github.com/simonw/datasette-template-sql/releases)) - 2026-04-08

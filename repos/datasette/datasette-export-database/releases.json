@@ -4,6 +4,13 @@
   "releases": [
     {
       "author": "simonw",
+      "published_at": "2026-12-22T23:57:20Z",
+      "published_day": "2026-12-22",
+      "release": "0.3a3",
+      "url": "https://github.com/datasette/datasette-export-database/releases/tag/0.3a3"
+    },
+    {
+      "author": "simonw",
       "published_at": "2026-06-25T17:21:09Z",
       "published_day": "2026-06-25",
       "release": "0.3a2",
@@ -53,6 +60,6 @@
     }
   ],
   "repo": "datasette-export-database",
-  "total_releases": 7,
+  "total_releases": 8,
   "url": "https://github.com/datasette/datasette-export-database"
 }

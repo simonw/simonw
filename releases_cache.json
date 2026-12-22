@@ -273,6 +273,12 @@
     "description": "gzip middleware for ASGI applications, extracted from Starlette",
     "releases": [
       {
+        "published_at": "2026-12-22T23:49:26Z",
+        "published_day": "2026-12-22",
+        "release": "0.4",
+        "url": "https://github.com/simonw/asgi-gzip/releases/tag/0.4"
+      },
+      {
         "published_at": "2026-04-09T03:54:40Z",
         "published_day": "2026-04-09",
         "release": "0.3",
@@ -293,7 +299,7 @@
     ],
     "repo": "asgi-gzip",
     "repo_url": "https://github.com/simonw/asgi-gzip",
-    "total_releases": 3
+    "total_releases": 4
   },
   "asgi-log-to-sqlite": {
     "description": "ASGI middleware for logging traffic to a SQLite database",
@@ -5051,6 +5057,12 @@
     "description": "Export a copy of a mutable SQLite database on demand",
     "releases": [
       {
+        "published_at": "2026-12-22T23:57:20Z",
+        "published_day": "2026-12-22",
+        "release": "0.3a3",
+        "url": "https://github.com/datasette/datasette-export-database/releases/tag/0.3a3"
+      },
+      {
         "published_at": "2026-06-25T17:21:09Z",
         "published_day": "2026-06-25",
         "release": "0.3a2",
@@ -5095,7 +5107,7 @@
     ],
     "repo": "datasette-export-database",
     "repo_url": "https://github.com/datasette/datasette-export-database",
-    "total_releases": 7
+    "total_releases": 8
   },
   "datasette-export-notebook": {
     "description": "Datasette plugin providing instructions for exporting data to Jupyter or Observable",
@@ -12095,6 +12107,12 @@
     "description": "LLM access to models by Anthropic, including the Claude series",
     "releases": [
       {
+        "published_at": "2026-12-22T23:53:09Z",
+        "published_day": "2026-12-22",
+        "release": "0.32",
+        "url": "https://github.com/simonw/llm-anthropic/releases/tag/0.32"
+      },
+      {
         "published_at": "2026-11-09T23:58:46Z",
         "published_day": "2026-11-09",
         "release": "0.31",
@@ -12271,7 +12289,7 @@
     ],
     "repo": "llm-anthropic",
     "repo_url": "https://github.com/simonw/llm-anthropic",
-    "total_releases": 29
+    "total_releases": 30
   },
   "llm-anyscale-endpoints": {
     "description": "LLM plugin for models hosted by Anyscale Endpoints",
