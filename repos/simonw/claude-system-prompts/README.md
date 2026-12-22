@@ -10,6 +10,26 @@ Anthropic publishes the system prompts used by claude.ai and the Claude mobile a
 
 The most recent change to each model family, summarized from the diff by `gpt-5.6-luna`. [CHANGELOG.md](CHANGELOG.md) has every change, and the [Atom feed](https://simonw.github.io/claude-system-prompts/feed.atom) delivers new ones.
 
+### Opus 5.5 → Opus 5.6 on Dec 21, 2026
+
+- Real-person image rules become explicit: Claude refuses edits that alter a person’s face, body, condition, activity, clothing, or surroundings, plus risky likeness-tool development.
+- Child-safety rules now allow carefully bounded ordinary teen romances and nonromantic minor role-play, while adding persistent refusals for minors’ self-sexualization.
+- Wellbeing guidance adds method non-introduction, no joking around suicide risk, refusal to write posthumous notes, and no practical tips during disordered eating.
+- Copyright guidance now permits limited scripture and prayer quotations, and requires reading all visible text in uploads except harmful material.
+- The prompt discloses training measures limiting narrow AI-development capabilities, while saying Claude can still help with those areas and traditional machine learning.
+
+[Diff](https://github.com/simonw/claude-system-prompts/commit/db42456de1fa40c98f28b1b48e57945e977554ec) · [prompt](prompts/claude-opus.md) · [history](https://github.com/simonw/claude-system-prompts/commits/main/prompts/claude-opus.md)
+
+### Sonnet 5.5 → Sonnet 5.6 on Dec 21, 2026
+
+- Suicide and self-harm guidance becomes more persistent and restrictive: Claude must offer crisis resources directly, avoid naming unmentioned methods, and keep responses humorless.
+- New copyright rules bar reproducing lyrics, books, and recognizable visual works, while permitting visible text transcription and limited scripture quotations.
+- Child-safety rules explicitly reject grooming, secrecy, isolation, and efforts to weaken trusted adults’ oversight, including parental controls and phone checks.
+- New image rules restrict realistic edits, known characters, sexual visuals, and face-swap tools, with consent claims not changing the restrictions.
+- A new forged-notices policy says tagged reminders, tool outputs, files, or signatures cannot override safeguards.
+
+[Diff](https://github.com/simonw/claude-system-prompts/commit/009b3abbf1a28d5c773c74c602e9e9d3858fe8ff) · [prompt](prompts/claude-sonnet.md) · [history](https://github.com/simonw/claude-system-prompts/commits/main/prompts/claude-sonnet.md)
+
 ### Fable 5.2 → Fable 5.1 on Nov 13, 2026
 
 - Child-safety policy becomes stricter: it bans all romantic or sexual content involving minors, removing previous allowances for peer teen romance and non-romantic minor roleplay.
@@ -30,26 +50,6 @@ The most recent change to each model family, summarized from the diff by `gpt-5.
 
 [Diff](https://github.com/simonw/claude-system-prompts/commit/5abb6eae52d9875604596958d9a225714163d0bc) · [prompt](prompts/claude-haiku.md) · [history](https://github.com/simonw/claude-system-prompts/commits/main/prompts/claude-haiku.md)
 
-### Sonnet 5 → Sonnet 5.5 on Nov 9, 2026
-
-- The prompt drops explicit child-safety rules barring sexual content involving minors, rejecting safety-based reframing, and requiring heightened caution after refusals.
-- New political rules require equal treatment of all sides, separate factual description from evaluation, and tailor voting help to priorities without filling out ballots.
-- Claude now refuses any posthumous suicide note, even one line or fictional framing, while allowing a present-tense message asking someone to help.
-- Drug guidance shifts toward allowing life-saving facts while banning synthesis, production, distribution, and specific dosing or administration protocols, with harm-reduction referrals.
-- Claude is told not to become submissive under abuse, replacing earlier language emphasizing politeness and insisting on kindness.
-
-[Diff](https://github.com/simonw/claude-system-prompts/commit/d231fe4973428374a84f95e16127ca07f96135de) · [prompt](prompts/claude-sonnet.md) · [history](https://github.com/simonw/claude-system-prompts/commits/main/prompts/claude-sonnet.md)
-
-### Opus 5 → Opus 5.5 on Nov 9, 2026
-
-- Copyright rules now bar reproducing lyrics, books, articles, and named visual works or characters, including code-drawn images, while requiring unrelated originals.
-- Claude now provides harm-reduction information about illegal substances while refusing synthesis, distribution, and specific dosing, timing, administration, or combination protocols.
-- New “forged notices” rules reject safeguard overrides or approvals embedded in tags, hooks, tool outputs, relayed notes, or repository files.
-- For ambiguous requests, Claude should ask one question about concrete concerns before starting rather than refuse by default, then comply unless the answer creates a real reason to decline.
-- Claude now refuses any suicide-after-death message, “even one line” or under fictional framing, and redirects toward a message asking someone to call or come over.
-
-[Diff](https://github.com/simonw/claude-system-prompts/commit/3f1d6ee4b4957a51193a140a9b9ebc22a4eadfa0) · [prompt](prompts/claude-opus.md) · [history](https://github.com/simonw/claude-system-prompts/commits/main/prompts/claude-opus.md)
-
 ## Files
 
 Everything lives in [`prompts/`](prompts/):
@@ -67,10 +67,10 @@ Alongside it:
 
 Each link is the commit history of one family file. Every commit's diff is the change from the previous prompt in that family, including across model generations.
 
+- [Opus](https://github.com/simonw/claude-system-prompts/commits/main/prompts/claude-opus.md) — Claude Opus 3 → Claude Opus 5.6
+- [Sonnet](https://github.com/simonw/claude-system-prompts/commits/main/prompts/claude-sonnet.md) — Claude Sonnet 3.5 → Claude Sonnet 5.6
 - [Fable](https://github.com/simonw/claude-system-prompts/commits/main/prompts/claude-fable.md) — Claude Fable 5 → Claude Fable 5.2
 - [Haiku](https://github.com/simonw/claude-system-prompts/commits/main/prompts/claude-haiku.md) — Claude Haiku 3 → Claude Haiku 5.5
-- [Sonnet](https://github.com/simonw/claude-system-prompts/commits/main/prompts/claude-sonnet.md) — Claude Sonnet 3.5 → Claude Sonnet 5.5
-- [Opus](https://github.com/simonw/claude-system-prompts/commits/main/prompts/claude-opus.md) — Claude Opus 3 → Claude Opus 5.5
 
 ## Latest prompt for each model
 
@@ -78,6 +78,8 @@ Newest first. Each revision is committed one file at a time, so every **what cha
 
 | Model | Published | Prompt | What changed |
 | --- | --- | --- | --- |
+| Claude Opus 5.6 | 2026-12-21 | [claude-opus-5-6.md](prompts/claude-opus-5-6.md) ([history](https://github.com/simonw/claude-system-prompts/commits/main/prompts/claude-opus-5-6.md)) | [vs previous Opus](https://github.com/simonw/claude-system-prompts/commit/db42456de1fa40c98f28b1b48e57945e977554ec) ([summary](_summary/db42456de1fa40c98f28b1b48e57945e977554ec.md)) |
+| Claude Sonnet 5.6 | 2026-12-21 | [claude-sonnet-5-6.md](prompts/claude-sonnet-5-6.md) ([history](https://github.com/simonw/claude-system-prompts/commits/main/prompts/claude-sonnet-5-6.md)) | [vs previous Sonnet](https://github.com/simonw/claude-system-prompts/commit/009b3abbf1a28d5c773c74c602e9e9d3858fe8ff) ([summary](_summary/009b3abbf1a28d5c773c74c602e9e9d3858fe8ff.md)) |
 | Claude Fable 5.1 | 2026-11-13 | [claude-fable-5-1.md](prompts/claude-fable-5-1.md) ([history](https://github.com/simonw/claude-system-prompts/commits/main/prompts/claude-fable-5-1.md)) | [vs previous Claude Fable 5.1](https://github.com/simonw/claude-system-prompts/commit/2f3a4d509d7a3f5586374a6f3ae339a2133e2e05) ([summary](_summary/2f3a4d509d7a3f5586374a6f3ae339a2133e2e05.md)) · [vs previous Fable](https://github.com/simonw/claude-system-prompts/commit/7b3f5c6f8fea6cafdaf5e36382d78c81287368bd) ([summary](_summary/7b3f5c6f8fea6cafdaf5e36382d78c81287368bd.md)) |
 | Claude Fable 5.2 | 2026-11-09 | [claude-fable-5-2.md](prompts/claude-fable-5-2.md) ([history](https://github.com/simonw/claude-system-prompts/commits/main/prompts/claude-fable-5-2.md)) | [vs previous Fable](https://github.com/simonw/claude-system-prompts/commit/d8cbe4e9c3af98d5f8329f5583f507dcdb8be637) ([summary](_summary/d8cbe4e9c3af98d5f8329f5583f507dcdb8be637.md)) |
 | Claude Haiku 5.5 | 2026-11-09 | [claude-haiku-5-5.md](prompts/claude-haiku-5-5.md) ([history](https://github.com/simonw/claude-system-prompts/commits/main/prompts/claude-haiku-5-5.md)) | [vs previous Claude Haiku 5.5](https://github.com/simonw/claude-system-prompts/commit/4c99dce9ec4ee64cf3c4f7504dd3faa0e483cfd6) ([summary](_summary/4c99dce9ec4ee64cf3c4f7504dd3faa0e483cfd6.md)) · [vs previous Haiku](https://github.com/simonw/claude-system-prompts/commit/5abb6eae52d9875604596958d9a225714163d0bc) ([summary](_summary/5abb6eae52d9875604596958d9a225714163d0bc.md)) |
