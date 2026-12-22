@@ -22,6 +22,8 @@ gzip_app = GZipMiddleware(app)
 ```
 Consult the [Starlette GZipMiddleware documentation](https://www.starlette.io/middleware/#gzipmiddleware) for full details.
 
+Response bodies of 128 KiB or more are compressed in a worker thread, to avoid blocking the event loop. [Pyodide](https://pyodide.org/) cannot start threads, so everything is compressed inline there.
+
 ## Should you use this package?
 
 This package exists purely for use by ASGI applications that want to add gzip support without adding the whole of [Starlette](https://www.starlette.io/) as a dependency.
@@ -38,6 +40,8 @@ The GitHub repository for this library uses [Git scraping](https://simonwillison
 
 Any time a change to that file is detected, an issue will be automatically created in the repository. This issue should be closed once the change to Starlette has been applied here, if necessary.
 
+The `tracking/status.json` file records when Starlette was last checked and the most recent commit to change that file. It is updated at least once a month, which also stops GitHub from disabling the scheduled check due to inactivity.
+
 For more details on how this works, see [Automatically opening issues when tracked file content changes](https://simonwillison.net/2022/Apr/28/issue-on-changes/).
 
 ## Development
@@ -46,3 +50,8 @@ To contribute to this library, first checkout the code. Then run the tests with 
 
     cd asgi-gzip
     uv run pytest
+
+To test the package in Pyodide, running in a real browser using [shot-scraper](https://shot-scraper.datasette.io/):
+
+    PYTHON="uv run --with build python" SHOT_SCRAPER="uvx shot-scraper" \
+      ./test-in-pyodide-with-shot-scraper.sh
