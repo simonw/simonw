@@ -468,11 +468,22 @@ Options:
 - `-m`, `--model` — LLM model to use
 - `-c`, `--config` — Path to a JSON/YAML Datasette configuration file
 - `-s`, `--setting` — Repeatable configuration key and value, with support for nested keys and JSON values
+- `--internal` — Path to a persistent Datasette internal database. Without this, the conversation is discarded when the chat ends
 - `--root` — Run as the Datasette root actor, allowing all permissions
 - `--yes` — Automatically approve yes/no confirmation prompts
 - `--unsafe` — Equivalent to `--root --yes`
 
 By default the CLI runs as an actor called `cli` and respects Datasette permissions. Tools that ask for approval show a terminal prompt; for example, `execute_write_sql` shows a plain-text version of the SQL, parameters, permissions and warnings before asking for confirmation. Use `--yes` to skip yes/no confirmations, `--root` to run with root permissions, or `--unsafe` to do both.
+
+Use `--internal` to keep a record of your conversations:
+
+```bash
+datasette agent chat data.db --internal internal.db --root
+```
+
+This can be the same file you pass to `datasette --internal`, including while that server is running. Conversations belong to the actor that started them, so a chat started with `--root` is listed at `/-/agent` when you are signed in as root. Each `datasette agent chat` command starts a new conversation.
+
+Background agents started from a CLI chat stop when that chat exits.
 
 ### Listing available tools
 

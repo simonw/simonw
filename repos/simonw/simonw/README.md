@@ -4,6 +4,12 @@ Currently working on [Datasette](https://datasette.io/), [LLM](https://llm.datas
 
 ### Recent releases
 <!-- recent_releases starts -->
+[datasette-export-database 0.3a3](https://github.com/datasette/datasette-export-database/releases/tag/0.3a3) - 2026-12-22
+
+[llm-anthropic 0.32](https://github.com/simonw/llm-anthropic/releases/tag/0.32) - 2026-12-22
+
+[asgi-gzip 0.4](https://github.com/simonw/asgi-gzip/releases/tag/0.4) - 2026-12-22
+
 [datasette-lite Datasette Lite v0.1.0-alpha.3](https://github.com/simonw/datasette-lite/releases/tag/v0.1.0-alpha.3) - 2026-12-20
 
 [datasette-import-from-url 0.1a1](https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a1) - 2026-12-18
@@ -13,12 +19,6 @@ Currently working on [Datasette](https://datasette.io/), [LLM](https://llm.datas
 [ijson-pyodide 3.6.0.post1](https://github.com/simonw/ijson-pyodide/releases/tag/3.6.0.post1) - 2026-12-18
 
 [datasette-enrichments-json 0.1a0](https://github.com/datasette/datasette-enrichments-json/releases/tag/0.1a0) - 2026-12-18
-
-[datasette-unsafe-root-for-all 0.1a0](https://github.com/datasette/datasette-unsafe-root-for-all/releases/tag/0.1a0) - 2026-12-18
-
-[llm-openai-via-codex 0.1a1](https://github.com/simonw/llm-openai-via-codex/releases/tag/0.1a1) - 2026-12-18
-
-[datasette-enrichments-re2 0.2a0](https://github.com/datasette/datasette-enrichments-re2/releases/tag/0.2a0) - 2026-12-17
 <!-- recent_releases ends -->
 More [recent releases](https://github.com/simonw/simonw/blob/main/releases.md)
 </td><td valign="top" width="34%">
