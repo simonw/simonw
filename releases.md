@@ -1,8 +1,10 @@
 # Released projects
 
-Listing <!-- releases_count starts -->2,398<!-- releases_count ends --> releases across <!-- project_count starts -->423<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
+Listing <!-- releases_count starts -->2,399<!-- releases_count ends --> releases across <!-- project_count starts -->423<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
+* **[datasette-agent](https://github.com/datasette/datasette-agent)**: [0.8a0](https://github.com/datasette/datasette-agent/releases/tag/0.8a0) - ([13 releases total](https://github.com/datasette/datasette-agent/releases)) - 2026-12-23
+<br />An LLM-powered agent for Datasette
 * **[datasette-export-database](https://github.com/datasette/datasette-export-database)**: [0.3a3](https://github.com/datasette/datasette-export-database/releases/tag/0.3a3) - ([8 releases total](https://github.com/datasette/datasette-export-database/releases)) - 2026-12-22
 <br />Export a copy of a mutable SQLite database on demand
 * **[llm-anthropic](https://github.com/simonw/llm-anthropic)**: [0.32](https://github.com/simonw/llm-anthropic/releases/tag/0.32) - ([30 releases total](https://github.com/simonw/llm-anthropic/releases)) - 2026-12-22
@@ -57,8 +59,6 @@ Listing <!-- releases_count starts -->2,398<!-- releases_count ends --> releases
 <br />A charting plugin for Datasette
 * **[datasette-mcp](https://github.com/datasette/datasette-mcp)**: [0.4](https://github.com/datasette/datasette-mcp/releases/tag/0.4) - ([4 releases total](https://github.com/datasette/datasette-mcp/releases)) - 2026-11-27
 <br />Adds a /-/mcp MCP server to any Datasette instance
-* **[datasette-agent](https://github.com/datasette/datasette-agent)**: [0.7a1](https://github.com/datasette/datasette-agent/releases/tag/0.7a1) - ([12 releases total](https://github.com/datasette/datasette-agent/releases)) - 2026-11-24
-<br />An LLM-powered agent for Datasette
 * **[llm-glm](https://github.com/simonw/llm-glm)**: [0.1](https://github.com/simonw/llm-glm/releases/tag/0.1) - 2026-11-23
 <br />Access models via the Z.ai API
 * **[ready-for-datasette](https://github.com/datasette/ready-for-datasette)**: [0.2](https://github.com/datasette/ready-for-datasette/releases/tag/0.2) - ([2 releases total](https://github.com/datasette/ready-for-datasette/releases)) - 2026-11-23
