@@ -24,6 +24,8 @@ To see the models available via your Codex subscription run:
 ```bash
 llm models -q openai-codex
 ```
+If this shows no models then the plugin could not find a working login, or could not fetch the list of models from OpenAI. It uses the ChatGPT login created by `codex login`, and does not support Codex configured with an API key.
+
 To run a prompt against one of those models:
 ```bash
 llm -m openai-codex/gpt-5.5 'Generate an SVG of a pelican riding a bicycle'
