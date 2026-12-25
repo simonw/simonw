@@ -1,0 +1,16 @@
+{
+  "description": "Turn JSON arrays of numbers into little charts",
+  "owner": "datasette",
+  "releases": [
+    {
+      "author": "simonw",
+      "published_at": "2026-12-25T08:57:27Z",
+      "published_day": "2026-12-25",
+      "release": "0.1",
+      "url": "https://github.com/datasette/datasette-sparklines/releases/tag/0.1"
+    }
+  ],
+  "repo": "datasette-sparklines",
+  "total_releases": 1,
+  "url": "https://github.com/datasette/datasette-sparklines"
+}

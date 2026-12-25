@@ -1,8 +1,10 @@
 # Released projects
 
-Listing <!-- releases_count starts -->2,399<!-- releases_count ends --> releases across <!-- project_count starts -->423<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
+Listing <!-- releases_count starts -->2,400<!-- releases_count ends --> releases across <!-- project_count starts -->424<!-- project_count ends --> of my projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
+* **[datasette-sparklines](https://github.com/datasette/datasette-sparklines)**: [0.1](https://github.com/datasette/datasette-sparklines/releases/tag/0.1) - 2026-12-25
+<br />Turn JSON arrays of numbers into little charts
 * **[datasette-agent](https://github.com/datasette/datasette-agent)**: [0.8a0](https://github.com/datasette/datasette-agent/releases/tag/0.8a0) - ([13 releases total](https://github.com/datasette/datasette-agent/releases)) - 2026-12-23
 <br />An LLM-powered agent for Datasette
 * **[datasette-export-database](https://github.com/datasette/datasette-export-database)**: [0.3a3](https://github.com/datasette/datasette-export-database/releases/tag/0.3a3) - ([8 releases total](https://github.com/datasette/datasette-export-database/releases)) - 2026-12-22

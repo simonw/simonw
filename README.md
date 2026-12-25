@@ -4,6 +4,8 @@ Currently working on [Datasette](https://datasette.io/), [LLM](https://llm.datas
 
 ### Recent releases
 <!-- recent_releases starts -->
+[datasette-sparklines 0.1](https://github.com/datasette/datasette-sparklines/releases/tag/0.1) - 2026-12-25
+
 [datasette-agent 0.8a0](https://github.com/datasette/datasette-agent/releases/tag/0.8a0) - 2026-12-23
 
 [datasette-export-database 0.3a3](https://github.com/datasette/datasette-export-database/releases/tag/0.3a3) - 2026-12-22
@@ -17,8 +19,6 @@ Currently working on [Datasette](https://datasette.io/), [LLM](https://llm.datas
 [datasette-import-from-url 0.1a1](https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a1) - 2026-12-18
 
 [datasette-open-data-search 0.1a0](https://github.com/datasette/datasette-open-data-search/releases/tag/0.1a0) - 2026-12-18
-
-[ijson-pyodide 3.6.0.post1](https://github.com/simonw/ijson-pyodide/releases/tag/3.6.0.post1) - 2026-12-18
 <!-- recent_releases ends -->
 More [recent releases](https://github.com/simonw/simonw/blob/main/releases.md)
 </td><td valign="top" width="34%">
