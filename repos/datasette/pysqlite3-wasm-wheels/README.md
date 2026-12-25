@@ -46,6 +46,31 @@ print(pysqlite3.sqlite_version)
 
 Newest SQLite version first. `path` is relative to `wheels.json`. `pyodide_version` is the Pyodide release the wheel was built and tested against.
 
+The optional `build_flags` array lists the extra flags used for that wheel. It comes from `pysqlite3/build_flags.json` inside the wheel. Older wheels omit this field.
+
+## Optional SQLite features
+
+These wheels are designed for comparing SQLite versions and debugging SQL. We enable the following features when the SQLite release supports them.
+
+| Compile flag | What you can do |
+| --- | --- |
+| `SQLITE_ENABLE_DBSTAT_VTAB` | See how much space each table and index uses with `dbstat`. |
+| `SQLITE_ENABLE_OFFSET_SQL_FUNC` | Find the byte offset of a record with `sqlite_offset(column)`. |
+| `SQLITE_ENABLE_BYTECODE_VTAB` | Query the instructions in `bytecode(sql)` and the tables and indexes in `tables_used(sql)`. |
+| `SQLITE_ENABLE_EXPLAIN_COMMENTS` | Read comments alongside instructions in `EXPLAIN` and `bytecode()`. |
+| `SQLITE_ENABLE_STMTVTAB` | Inspect prepared statements, memory use and execution counts on the current connection with `sqlite_stmt`. |
+| `SQLITE_ENABLE_UNKNOWN_SQL_FUNCTION` | Run `EXPLAIN` on queries that use functions you don't have installed. |
+| `SQLITE_ENABLE_GEOPOLY` | Calculate polygon areas and test for containment and overlap. |
+| `SQLITE_ENABLE_PERCENTILE` | Calculate `median()`, `percentile()`, `percentile_cont()` and `percentile_disc()`. |
+| `SQLITE_ENABLE_ORDERED_SET_AGGREGATES` | Use `WITHIN GROUP (ORDER BY ...)` with supported aggregates. |
+| `SQLITE_ENABLE_UPDATE_DELETE_LIMIT` | Use `ORDER BY` and `LIMIT` with `UPDATE` and `DELETE`. |
+
+Run `PRAGMA compile_options` to see SQLite's own list, including features enabled by pysqlite3 such as R*Tree and FTS5.
+
+The build checks the tagged SQLite source for each flag in [build-flags.json](build-flags.json). Flags marked `"parser": true` are also passed to SQLite's parser generator. A `min_version` can exclude releases with known WebAssembly issues. For example, we enable DBSTAT from 3.9.0 because querying it crashed WebAssembly in a test with 3.8.10.
+
+Each new wheel runs [SQL checks](scripts/check_features.py) in Pyodide before it replaces an existing wheel.
+
 ## How it works
 
 [.github/workflows/build.yml](.github/workflows/build.yml) runs every hour. It lists the `version-3.*` tags in the SQLite mirror, works out which have no wheel yet and builds up to 10 of them, newest first. Each wheel is tested in Pyodide under Node.js and then committed along with an updated `wheels.json`. A version that fails to build or fails its test is recorded in `failures.json` and not tried again until the pysqlite3 or Pyodide version in `scripts/build_missing.py` changes.
@@ -60,7 +85,7 @@ scripts/build_missing.py build --max 10    # build the 10 newest missing version
 ```
 
 - `scripts/build.sh` builds one wheel: it generates the SQLite amalgamation from the tagged source, drops it into the pysqlite3 source and runs `pyodide build`
-- `scripts/test.mjs` installs a wheel into Pyodide and checks `sqlite_version()`
+- `scripts/test.mjs` installs a wheel into Pyodide and checks `sqlite_version()` and the selected SQL features
 - `scripts/build_missing.py` finds missing versions, runs the other two and maintains `wheels.json`
 
 [research.md](research.md) has the original notes on the build recipe.
